@@ -1,0 +1,10 @@
+{"instruction": "Explain the verification process for a B2B customer\u2019s bank account.", "output": "B2B bank account verification is done via penny-drop confirmation and matching account details with GST/PAN."}
+{"instruction": "How is geolocation used to prevent fraud?", "output": "Geolocation compares customer location with delivery address and flags high-risk mismatches."}
+{"instruction": "What steps are taken if PAN verification fails?", "output": "If PAN verification fails, the customer is asked to re-upload documents or undergo manual compliance review."}
+{"instruction": "Describe the role of the compliance team in manual KYC review.", "output": "The compliance team verifies documents manually, checks for fraud, and approves or rejects KYC applications."}
+{"instruction": "Explain how user roles limit access to financial operations.", "output": "User roles define access levels, restricting sensitive operations like refunds and settlements to authorized staff only."}
+{"instruction": "Describe the steps in a B2C multi-item order from placement to delivery.", "output": "Customer places order, inventory is checked, items are picked and packed, courier is assigned, and delivery is confirmed."}
+{"instruction": "Explain the steps of the financial settlement workflow after order delivery.", "output": "Settlement workflow includes reconciliation of payments, commission deduction, vendor payout, and reporting."}
+{"instruction": "What documents are required for Tier 2 KYC for a small business?", "output": "Tier 2 KYC requires PAN card, business registration proof, address verification, and bank account details."}
+{"instruction": "How long should a Tier 1 account be activated after verification?", "output": "A Tier 1 account should be activated within 24 hours after successful verification."}
+{"instruction": "Write a function to calculate a user\u2019s risk score based on KYC level and transaction frequency.", "output": "def risk_score(kyc_level, tx_count):\n    return kyc_level * tx_count"}

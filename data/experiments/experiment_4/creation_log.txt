@@ -1,0 +1,5 @@
+Model: test_customer_support_bot
+Base Model: llama3.2:1b
+Created: 2025-10-31T22:50:02.034101
+Training Data: D:\Project 1 - FineTuning LLM\finetuning playground\data\experiments\experiment_4\training_data.jsonl
+System Prompt: You are a helpful customer support assistant.

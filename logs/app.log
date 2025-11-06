@@ -1,0 +1,1194 @@
+2025-10-31 12:33:39 | INFO     | __main__:<module>:4 - Logging test - INFO level
+2025-10-31 12:33:39 | WARNING  | __main__:<module>:5 - Logging test - WARNING level
+2025-10-31 12:33:39 | ERROR    | __main__:<module>:6 - Logging test - ERROR level
+2025-10-31 12:33:39 | SUCCESS  | __main__:<module>:7 - Logging test - SUCCESS level
+2025-10-31 13:15:53 | INFO     | __main__:<module>:96 - Initializing database...
+2025-10-31 13:15:53 | SUCCESS  | __main__:create_default_test_prompts:87 - ✅ Created 10 default test prompts
+2025-10-31 13:15:53 | SUCCESS  | __main__:<module>:99 - ✅ Database setup complete!
+2025-10-31 16:11:36 | INFO     | __main__:test_database_operations:16 - === Testing Database Operations ===
+2025-10-31 16:11:36 | INFO     | __main__:test_database_operations:19 - 
+1. Creating test dataset...
+2025-10-31 16:11:36 | INFO     | backend.util.db_helper:create_dataset:36 - Created dataset: test_dataset_001 with 100 examples
+2025-10-31 16:11:36 | SUCCESS  | __main__:test_database_operations:32 - ✅ Created dataset: <Dataset(id=1, name='test_dataset_001', examples=100)>
+2025-10-31 16:11:36 | INFO     | __main__:test_database_operations:35 - 
+2. Retrieving dataset...
+2025-10-31 16:11:36 | SUCCESS  | __main__:test_database_operations:37 - ✅ Retrieved: test_dataset_001
+2025-10-31 16:11:36 | INFO     | __main__:test_database_operations:40 - 
+3. Creating test experiment...
+2025-10-31 16:11:36 | INFO     | backend.util.db_helper:create_experiment:99 - Created experiment: test_experiment_001
+2025-10-31 16:11:36 | SUCCESS  | __main__:test_database_operations:50 - ✅ Created experiment: <Experiment(id=1, name='test_experiment_001', status='pending')>
+2025-10-31 16:11:36 | INFO     | __main__:test_database_operations:53 - 
+4. Updating experiment status...
+2025-10-31 16:11:36 | INFO     | backend.util.db_helper:update_experiment_status:124 - Updated experiment 1 status: running
+2025-10-31 16:11:36 | SUCCESS  | __main__:test_database_operations:60 - ✅ Updated status: running, Progress: 50.0%
+2025-10-31 16:11:36 | INFO     | __main__:test_database_operations:63 - 
+5. Getting all experiments...
+2025-10-31 16:11:36 | SUCCESS  | __main__:test_database_operations:65 - ✅ Found 1 experiments
+2025-10-31 16:11:36 | INFO     | __main__:test_database_operations:68 - 
+6. Getting test prompts...
+2025-10-31 16:11:36 | SUCCESS  | __main__:test_database_operations:70 - ✅ Found 10 test prompts
+2025-10-31 16:11:36 | SUCCESS  | __main__:test_database_operations:73 - ✅ Categories: ['summarization', 'question_answering', 'code_generation', 'creative_writing', 'translation', 'explanation', 'email_writing', 'math', 'reasoning', 'formatting']
+2025-10-31 16:11:36 | INFO     | __main__:test_database_operations:76 - 
+7. Creating test result...
+2025-10-31 16:11:36 | SUCCESS  | __main__:test_database_operations:86 - ✅ Created test result: <TestResult(id=1, experiment_id=1, score=5.0)>
+2025-10-31 16:11:36 | INFO     | __main__:test_database_operations:89 - 
+8. Creating quality check...
+2025-10-31 16:11:36 | SUCCESS  | __main__:test_database_operations:100 - ✅ Created quality check: <QualityCheck(id=1, check='Response Quality', improvement=26.153846153846143%)>
+2025-10-31 16:11:36 | SUCCESS  | __main__:test_database_operations:101 -    Improvement: 26.15%
+2025-10-31 16:11:36 | SUCCESS  | __main__:test_database_operations:103 - 
+🎉 All database tests passed!
+2025-10-31 16:32:32 | INFO     | backend.core.ollama_client:__init__:18 - Initialized Ollama client: http://localhost:11434
+2025-10-31 16:32:32 | INFO     | __main__:test_ollama:6 - Testing Ollama connection...
+2025-10-31 16:32:32 | SUCCESS  | backend.core.ollama_client:check_connection:25 - ✅ Connected to Ollama
+2025-10-31 16:32:32 | INFO     | backend.core.ollama_client:list_models:42 - Found 4 models
+2025-10-31 16:32:32 | INFO     | __main__:test_ollama:15 - Available models: ['llama3.2:3b', 'HybridTextModel:latest', 'plainText-model:latest', 'html-model:latest']
+2025-10-31 16:32:32 | INFO     | __main__:test_ollama:25 - Testing generation with llama3.2:3b...
+2025-10-31 16:33:26 | SUCCESS  | __main__:test_ollama:30 - Response: Hello!
+2025-10-31 16:33:26 | SUCCESS  | __main__:test_ollama:32 - ✅ All Ollama tests passed!
+2025-10-31 16:36:15 | INFO     | backend.core.ollama_client:__init__:18 - Initialized Ollama client: http://localhost:11434
+2025-10-31 16:36:15 | INFO     | __main__:test_ollama:7 - Testing Ollama connection...
+2025-10-31 16:36:15 | SUCCESS  | backend.core.ollama_client:check_connection:25 - ✅ Connected to Ollama
+2025-10-31 16:36:15 | INFO     | backend.core.ollama_client:list_models:42 - Found 4 models
+2025-10-31 16:36:15 | INFO     | __main__:test_ollama:16 - Available models: ['llama3.2:3b', 'HybridTextModel:latest', 'plainText-model:latest', 'html-model:latest']
+2025-10-31 16:36:15 | INFO     | __main__:test_ollama:26 - Testing generation with llama3.2:3b...
+2025-10-31 16:36:22 | SUCCESS  | __main__:test_ollama:31 - Response: Hello!
+2025-10-31 16:36:22 | SUCCESS  | __main__:test_ollama:33 - ✅ All Ollama tests passed!
+2025-10-31 16:37:17 | INFO     | backend.core.ollama_client:__init__:18 - Initialized Ollama client: http://localhost:11434
+2025-10-31 16:38:09 | INFO     | backend.core.ollama_client:__init__:18 - Initialized Ollama client: http://localhost:11434
+2025-10-31 16:38:09 | INFO     | __main__:test_ollama:20 - Testing Ollama connection...
+2025-10-31 16:38:10 | SUCCESS  | backend.core.ollama_client:check_connection:25 - ✅ Connected to Ollama
+2025-10-31 16:38:10 | INFO     | backend.core.ollama_client:list_models:42 - Found 4 models
+2025-10-31 16:38:10 | INFO     | __main__:test_ollama:29 - Available models: ['llama3.2:3b', 'HybridTextModel:latest', 'plainText-model:latest', 'html-model:latest']
+2025-10-31 16:38:10 | INFO     | __main__:test_ollama:39 - Testing generation with llama3.2:3b...
+2025-10-31 16:38:11 | SUCCESS  | __main__:test_ollama:44 - Response: Hello!
+2025-10-31 16:38:11 | SUCCESS  | __main__:test_ollama:46 - ✅ All Ollama tests passed!
+2025-10-31 16:38:11 | INFO     | __main__:test_ollama:48 - Generated Modelfile:
+2025-10-31 16:38:53 | INFO     | backend.core.ollama_client:__init__:18 - Initialized Ollama client: http://localhost:11434
+2025-10-31 16:38:53 | INFO     | __main__:test_ollama:20 - Testing Ollama connection...
+2025-10-31 16:38:53 | SUCCESS  | backend.core.ollama_client:check_connection:25 - ✅ Connected to Ollama
+2025-10-31 16:38:53 | INFO     | backend.core.ollama_client:list_models:42 - Found 4 models
+2025-10-31 16:38:53 | INFO     | __main__:test_ollama:29 - Available models: ['llama3.2:3b', 'HybridTextModel:latest', 'plainText-model:latest', 'html-model:latest']
+2025-10-31 16:38:53 | INFO     | __main__:test_ollama:39 - Testing generation with llama3.2:3b...
+2025-10-31 16:38:55 | SUCCESS  | __main__:test_ollama:44 - Response: Hello!
+2025-10-31 16:38:55 | INFO     | __main__:test_modelfile_generation:8 - 
+=== Testing Modelfile Generation ===
+2025-10-31 16:38:55 | SUCCESS  | __main__:test_ollama:48 - ✅ All Ollama tests passed!
+2025-10-31 16:38:55 | INFO     | __main__:test_ollama:50 - Generated Modelfile:
+2025-10-31 16:39:44 | INFO     | backend.core.ollama_client:__init__:18 - Initialized Ollama client: http://localhost:11434
+2025-10-31 16:39:44 | INFO     | __main__:test_ollama:11 - Testing Ollama connection...
+2025-10-31 16:39:44 | SUCCESS  | backend.core.ollama_client:check_connection:25 - ✅ Connected to Ollama
+2025-10-31 16:39:44 | INFO     | backend.core.ollama_client:list_models:42 - Found 4 models
+2025-10-31 16:39:44 | INFO     | __main__:test_ollama:20 - Available models: ['llama3.2:3b', 'HybridTextModel:latest', 'plainText-model:latest', 'html-model:latest']
+2025-10-31 16:39:44 | INFO     | __main__:test_ollama:30 - Testing generation with llama3.2:3b...
+2025-10-31 16:39:46 | SUCCESS  | __main__:test_ollama:35 - Response: Hello!
+2025-10-31 16:39:46 | SUCCESS  | __main__:test_ollama:39 - ✅ All Ollama tests passed!
+2025-10-31 16:39:46 | INFO     | __main__:test_ollama:40 - 
+=== Testing Modelfile Generation ===
+2025-10-31 16:39:46 | INFO     | __main__:test_ollama:49 - Generated Modelfile:
+2025-10-31 16:39:46 | SUCCESS  | __main__:test_ollama:51 - ✅ Modelfile generation test passed
+2025-10-31 16:43:35 | INFO     | backend.core.ollama_client:__init__:18 - Initialized Ollama client: http://localhost:11434
+2025-10-31 16:43:35 | INFO     | __main__:test_complete_workflow:16 - === Testing Complete Fine-Tuning Workflow ===
+
+2025-10-31 16:43:35 | INFO     | __main__:test_complete_workflow:19 - Step 0: Checking Ollama connection...
+2025-10-31 16:43:35 | SUCCESS  | backend.core.ollama_client:check_connection:25 - ✅ Connected to Ollama
+2025-10-31 16:43:35 | INFO     | backend.core.ollama_client:list_models:42 - Found 4 models
+2025-10-31 16:43:35 | INFO     | __main__:test_complete_workflow:29 - Base model llama3.2:1b not found. Pulling...
+2025-10-31 16:43:35 | INFO     | backend.core.ollama_client:pull_model:60 - Pulling model: llama3.2:1b
+2025-10-31 16:53:56 | INFO     | backend.core.ollama_client:__init__:18 - Initialized Ollama client: http://localhost:11434
+2025-10-31 16:53:56 | INFO     | __main__:test_complete_workflow:16 - === Testing Complete Fine-Tuning Workflow ===
+
+2025-10-31 16:53:56 | INFO     | __main__:test_complete_workflow:19 - Step 0: Checking Ollama connection...
+2025-10-31 16:53:56 | SUCCESS  | backend.core.ollama_client:check_connection:25 - ✅ Connected to Ollama
+2025-10-31 16:53:56 | INFO     | backend.core.ollama_client:list_models:42 - Found 4 models
+2025-10-31 16:53:56 | INFO     | __main__:test_complete_workflow:29 - Base model llama3.2:1b not found. Pulling...
+2025-10-31 16:53:56 | INFO     | backend.core.ollama_client:pull_model:60 - Pulling model: llama3.2:1b
+2025-10-31 16:56:44 | ERROR    | backend.core.ollama_client:pull_model:65 - Error pulling model llama3.2:1b: Server disconnected without sending a response.
+2025-10-31 16:56:44 | SUCCESS  | __main__:test_complete_workflow:32 - ✅ Ollama is ready
+
+2025-10-31 16:56:44 | INFO     | __main__:test_complete_workflow:40 - Step 1: Creating dataset record...
+2025-10-31 16:56:44 | INFO     | backend.util.db_helper:create_dataset:36 - Created dataset: test_customer_support with 10 examples
+2025-10-31 16:56:44 | SUCCESS  | __main__:test_complete_workflow:55 - ✅ Created dataset: test_customer_support
+
+2025-10-31 16:56:44 | INFO     | __main__:test_complete_workflow:58 - Step 2: Creating experiment...
+2025-10-31 16:56:44 | INFO     | backend.util.db_helper:create_experiment:99 - Created experiment: Test Customer Support Bot
+2025-10-31 16:56:44 | SUCCESS  | __main__:test_complete_workflow:67 - ✅ Created experiment: Test Customer Support Bot
+
+2025-10-31 16:56:44 | INFO     | __main__:test_complete_workflow:70 - Step 3: Starting fine-tuning...
+2025-10-31 16:56:44 | WARNING  | __main__:test_complete_workflow:71 - ⏳ This will take several minutes. Please wait...
+2025-10-31 16:56:44 | INFO     | backend.util.db_helper:update_experiment_status:124 - Updated experiment 2 status: running
+2025-10-31 16:56:44 | INFO     | backend.core.experiment_manager:_run_experiment:107 - [Experiment 2] Starting fine-tuning
+2025-10-31 16:56:44 | INFO     | backend.core.experiment_manager:start_experiment:81 - Started experiment 2 in background
+2025-10-31 16:56:44 | SUCCESS  | __main__:test_complete_workflow:82 - ✅ Experiment started
+
+2025-10-31 16:56:44 | INFO     | __main__:test_complete_workflow:85 - Step 4: Monitoring progress...
+2025-10-31 16:56:44 | INFO     | __main__:test_complete_workflow:88 - Status: running | Progress: 0%
+2025-10-31 16:56:44 | INFO     | backend.util.db_helper:update_experiment_status:124 - Updated experiment 2 status: running
+2025-10-31 16:56:44 | INFO     | backend.core.finetune_pipeline:create_fine_tuned_model:100 - Starting fine-tuning for experiment 2
+2025-10-31 16:56:44 | INFO     | backend.core.finetune_pipeline:prepare_training_data:37 - Preparing training data from: D:\Project 1 - FineTuning LLM\finetuning playground\data\datasets\sample_customer_support.jsonl
+2025-10-31 16:56:44 | SUCCESS  | backend.core.finetune_pipeline:prepare_training_data:75 - ✅ Prepared 10 training examples
+2025-10-31 16:56:44 | INFO     | backend.core.finetune_pipeline:create_fine_tuned_model:113 - Creating Modelfile...
+2025-10-31 16:56:44 | INFO     | backend.core.modelfile_generator:save_modelfile:80 - Saved Modelfile to: D:\Project 1 - FineTuning LLM\finetuning playground\data\experiments\experiment_2\Modelfile
+2025-10-31 16:56:44 | SUCCESS  | backend.core.finetune_pipeline:create_fine_tuned_model:127 - ✅ Modelfile created: D:\Project 1 - FineTuning LLM\finetuning playground\data\experiments\experiment_2\Modelfile
+2025-10-31 16:56:44 | INFO     | backend.core.finetune_pipeline:create_fine_tuned_model:130 - Building model 'test_customer_support_bot' (this may take several minutes)...
+2025-10-31 16:56:44 | ERROR    | backend.core.finetune_pipeline:create_fine_tuned_model:154 - Failed to create model: [?2026h[?25l[1Ggathering model components [K
+copying file sha256:d3cad38b1ff92bab6664728d746bd390221a2d47998be83493a8fa67f9e77cae 100% [K
+pulling manifest [K[?25h[?2026l
+Error: pull model manifest: Get "https://registry.ollama.ai/v2/library/llama3.2/manifests/1b": dial tcp: lookup registry.ollama.ai: no such host
+
+2025-10-31 16:56:44 | INFO     | backend.util.db_helper:update_experiment_status:124 - Updated experiment 2 status: failed
+2025-10-31 16:56:44 | ERROR    | backend.core.experiment_manager:_run_experiment:159 - [Experiment 2] ❌ Failed
+2025-10-31 17:00:51 | INFO     | backend.core.ollama_client:__init__:18 - Initialized Ollama client: http://localhost:11434
+2025-10-31 17:00:51 | INFO     | __main__:test_complete_workflow:16 - === Testing Complete Fine-Tuning Workflow ===
+
+2025-10-31 17:00:51 | INFO     | __main__:test_complete_workflow:19 - Step 0: Checking Ollama connection...
+2025-10-31 17:00:51 | SUCCESS  | backend.core.ollama_client:check_connection:25 - ✅ Connected to Ollama
+2025-10-31 17:00:51 | INFO     | backend.core.ollama_client:list_models:42 - Found 4 models
+2025-10-31 17:00:51 | INFO     | __main__:test_complete_workflow:29 - Base model llama3.2:1b not found. Pulling...
+2025-10-31 17:00:51 | INFO     | backend.core.ollama_client:pull_model:60 - Pulling model: llama3.2:1b
+2025-10-31 17:03:43 | ERROR    | backend.core.ollama_client:pull_model:65 - Error pulling model llama3.2:1b: Server disconnected without sending a response.
+2025-10-31 17:03:43 | SUCCESS  | __main__:test_complete_workflow:32 - ✅ Ollama is ready
+
+2025-10-31 17:03:43 | INFO     | __main__:test_complete_workflow:40 - Step 1: Creating dataset record...
+2025-10-31 17:03:43 | ERROR    | backend.util.db_helper:create_dataset:40 - Error creating dataset: (sqlite3.IntegrityError) UNIQUE constraint failed: datasets.name
+[SQL: INSERT INTO datasets (name, description, file_path, num_examples, avg_instruction_length, avg_output_length, categories, stats_json, created_at, updated_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)]
+[parameters: ('test_customer_support', 'Test dataset for customer support', 'D:\\Project 1 - FineTuning LLM\\finetuning playground\\data\\datasets\\sample_customer_support.jsonl', 10, None, None, 'null', 'null', '2025-10-31 11:33:43.407884', '2025-10-31 11:33:43.407891')]
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+2025-10-31 17:03:43 | ERROR    | __main__:test_complete_workflow:127 - Test failed with error: (sqlite3.IntegrityError) UNIQUE constraint failed: datasets.name
+[SQL: INSERT INTO datasets (name, description, file_path, num_examples, avg_instruction_length, avg_output_length, categories, stats_json, created_at, updated_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)]
+[parameters: ('test_customer_support', 'Test dataset for customer support', 'D:\\Project 1 - FineTuning LLM\\finetuning playground\\data\\datasets\\sample_customer_support.jsonl', 10, None, None, 'null', 'null', '2025-10-31 11:33:43.407884', '2025-10-31 11:33:43.407891')]
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+2025-10-31 21:49:44 | INFO     | backend.core.ollama_client:__init__:18 - Initialized Ollama client: http://localhost:11434
+2025-10-31 21:49:44 | INFO     | __main__:test_complete_workflow:16 - === Testing Complete Fine-Tuning Workflow ===
+
+2025-10-31 21:49:44 | INFO     | __main__:test_complete_workflow:19 - Step 0: Checking Ollama connection...
+2025-10-31 21:49:45 | SUCCESS  | backend.core.ollama_client:check_connection:25 - ✅ Connected to Ollama
+2025-10-31 21:49:45 | INFO     | backend.core.ollama_client:list_models:42 - Found 4 models
+2025-10-31 21:49:45 | INFO     | __main__:test_complete_workflow:29 - Base model llama3.2:1b not found. Pulling...
+2025-10-31 21:49:45 | INFO     | backend.core.ollama_client:pull_model:60 - Pulling model: llama3.2:1b
+2025-10-31 22:00:01 | SUCCESS  | backend.core.ollama_client:pull_model:62 - ✅ Successfully pulled llama3.2:1b
+2025-10-31 22:00:01 | SUCCESS  | __main__:test_complete_workflow:32 - ✅ Ollama is ready
+
+2025-10-31 22:00:01 | INFO     | __main__:test_complete_workflow:40 - Step 1: Creating dataset record...
+2025-10-31 22:00:01 | ERROR    | backend.util.db_helper:create_dataset:40 - Error creating dataset: (sqlite3.IntegrityError) UNIQUE constraint failed: datasets.name
+[SQL: INSERT INTO datasets (name, description, file_path, num_examples, avg_instruction_length, avg_output_length, categories, stats_json, created_at, updated_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)]
+[parameters: ('test_customer_support', 'Test dataset for customer support', 'D:\\Project 1 - FineTuning LLM\\finetuning playground\\data\\datasets\\sample_customer_support.jsonl', 10, None, None, 'null', 'null', '2025-10-31 16:30:01.574699', '2025-10-31 16:30:01.574709')]
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+2025-10-31 22:00:01 | ERROR    | __main__:test_complete_workflow:127 - Test failed with error: (sqlite3.IntegrityError) UNIQUE constraint failed: datasets.name
+[SQL: INSERT INTO datasets (name, description, file_path, num_examples, avg_instruction_length, avg_output_length, categories, stats_json, created_at, updated_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)]
+[parameters: ('test_customer_support', 'Test dataset for customer support', 'D:\\Project 1 - FineTuning LLM\\finetuning playground\\data\\datasets\\sample_customer_support.jsonl', 10, None, None, 'null', 'null', '2025-10-31 16:30:01.574699', '2025-10-31 16:30:01.574709')]
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+2025-10-31 22:28:00 | INFO     | backend.core.ollama_client:__init__:18 - Initialized Ollama client: http://localhost:11434
+2025-10-31 22:28:00 | INFO     | __main__:test_complete_workflow:16 - === Testing Complete Fine-Tuning Workflow ===
+
+2025-10-31 22:28:00 | INFO     | __main__:test_complete_workflow:19 - Step 0: Checking Ollama connection...
+2025-10-31 22:28:00 | SUCCESS  | backend.core.ollama_client:check_connection:25 - ✅ Connected to Ollama
+2025-10-31 22:28:00 | INFO     | backend.core.ollama_client:list_models:42 - Found 5 models
+2025-10-31 22:28:00 | SUCCESS  | __main__:test_complete_workflow:32 - ✅ Ollama is ready
+
+2025-10-31 22:28:00 | INFO     | __main__:test_complete_workflow:40 - Step 1: Creating dataset record...
+2025-10-31 22:28:00 | INFO     | __main__:test_complete_workflow:51 - Using existing dataset: test_customer_support
+2025-10-31 22:28:00 | INFO     | __main__:test_complete_workflow:64 - Step 2: Creating experiment...
+2025-10-31 22:28:00 | INFO     | backend.util.db_helper:create_experiment:99 - Created experiment: Test Customer Support Bot
+2025-10-31 22:28:00 | SUCCESS  | __main__:test_complete_workflow:73 - ✅ Created experiment: Test Customer Support Bot
+
+2025-10-31 22:28:00 | INFO     | __main__:test_complete_workflow:76 - Step 3: Starting fine-tuning...
+2025-10-31 22:28:00 | WARNING  | __main__:test_complete_workflow:77 - ⏳ This will take several minutes. Please wait...
+2025-10-31 22:28:01 | INFO     | backend.util.db_helper:update_experiment_status:124 - Updated experiment 3 status: running
+2025-10-31 22:28:01 | INFO     | backend.core.experiment_manager:_run_experiment:107 - [Experiment 3] Starting fine-tuning
+2025-10-31 22:28:01 | INFO     | backend.core.experiment_manager:start_experiment:81 - Started experiment 3 in background
+2025-10-31 22:28:01 | SUCCESS  | __main__:test_complete_workflow:88 - ✅ Experiment started
+
+2025-10-31 22:28:01 | INFO     | __main__:test_complete_workflow:91 - Step 4: Monitoring progress...
+2025-10-31 22:28:01 | INFO     | __main__:test_complete_workflow:94 - Status: running | Progress: 0%
+2025-10-31 22:28:01 | INFO     | backend.util.db_helper:update_experiment_status:124 - Updated experiment 3 status: running
+2025-10-31 22:28:01 | INFO     | backend.core.finetune_pipeline:create_fine_tuned_model:100 - Starting fine-tuning for experiment 3
+2025-10-31 22:28:01 | INFO     | backend.core.finetune_pipeline:prepare_training_data:37 - Preparing training data from: D:\Project 1 - FineTuning LLM\finetuning playground\data\datasets\sample_customer_support.jsonl
+2025-10-31 22:28:01 | SUCCESS  | backend.core.finetune_pipeline:prepare_training_data:75 - ✅ Prepared 10 training examples
+2025-10-31 22:28:01 | INFO     | backend.core.finetune_pipeline:create_fine_tuned_model:113 - Creating Modelfile...
+2025-10-31 22:28:01 | INFO     | backend.core.modelfile_generator:save_modelfile:80 - Saved Modelfile to: D:\Project 1 - FineTuning LLM\finetuning playground\data\experiments\experiment_3\Modelfile
+2025-10-31 22:28:01 | SUCCESS  | backend.core.finetune_pipeline:create_fine_tuned_model:127 - ✅ Modelfile created: D:\Project 1 - FineTuning LLM\finetuning playground\data\experiments\experiment_3\Modelfile
+2025-10-31 22:28:01 | INFO     | backend.core.finetune_pipeline:create_fine_tuned_model:130 - Building model 'test_customer_support_bot' (this may take several minutes)...
+2025-10-31 22:28:01 | ERROR    | backend.core.finetune_pipeline:create_fine_tuned_model:154 - Failed to create model: [?2026h[?25l[1Ggathering model components [K
+copying file sha256:d3cad38b1ff92bab6664728d746bd390221a2d47998be83493a8fa67f9e77cae 100% [K[?25h[?2026l[?2026h[?25l[A[1Ggathering model components [K
+copying file sha256:d3cad38b1ff92bab6664728d746bd390221a2d47998be83493a8fa67f9e77cae 100% [K[?25h[?2026l
+Error: 400 Bad Request: unknown type
+
+2025-10-31 22:28:01 | INFO     | backend.util.db_helper:update_experiment_status:124 - Updated experiment 3 status: failed
+2025-10-31 22:28:01 | ERROR    | backend.core.experiment_manager:_run_experiment:159 - [Experiment 3] ❌ Failed
+2025-10-31 22:28:06 | INFO     | __main__:test_complete_workflow:94 - Status: failed | Progress: 25%
+2025-10-31 22:28:06 | INFO     | __main__:test_complete_workflow:102 - 
+Step 5: Checking result...
+2025-10-31 22:28:06 | ERROR    | __main__:test_complete_workflow:130 - ❌ Fine-tuning failed: None
+2025-10-31 22:50:01 | INFO     | backend.core.ollama_client:__init__:18 - Initialized Ollama client: http://localhost:11434
+2025-10-31 22:50:01 | INFO     | __main__:test_complete_workflow:16 - === Testing Complete Fine-Tuning Workflow ===
+
+2025-10-31 22:50:01 | INFO     | __main__:test_complete_workflow:19 - Step 0: Checking Ollama connection...
+2025-10-31 22:50:01 | SUCCESS  | backend.core.ollama_client:check_connection:25 - ✅ Connected to Ollama
+2025-10-31 22:50:01 | INFO     | backend.core.ollama_client:list_models:42 - Found 5 models
+2025-10-31 22:50:01 | SUCCESS  | __main__:test_complete_workflow:32 - ✅ Ollama is ready
+
+2025-10-31 22:50:01 | INFO     | __main__:test_complete_workflow:40 - Step 1: Creating dataset record...
+2025-10-31 22:50:01 | INFO     | __main__:test_complete_workflow:51 - Using existing dataset: test_customer_support
+2025-10-31 22:50:01 | INFO     | __main__:test_complete_workflow:64 - Step 2: Creating experiment...
+2025-10-31 22:50:01 | INFO     | backend.util.db_helper:create_experiment:99 - Created experiment: Test Customer Support Bot
+2025-10-31 22:50:01 | SUCCESS  | __main__:test_complete_workflow:73 - ✅ Created experiment: Test Customer Support Bot
+
+2025-10-31 22:50:01 | INFO     | __main__:test_complete_workflow:76 - Step 3: Starting fine-tuning...
+2025-10-31 22:50:01 | WARNING  | __main__:test_complete_workflow:77 - ⏳ This will take several minutes. Please wait...
+2025-10-31 22:50:01 | INFO     | backend.util.db_helper:update_experiment_status:124 - Updated experiment 4 status: running
+2025-10-31 22:50:01 | INFO     | backend.core.experiment_manager:_run_experiment:107 - [Experiment 4] Starting fine-tuning
+2025-10-31 22:50:01 | INFO     | backend.core.experiment_manager:start_experiment:81 - Started experiment 4 in background
+2025-10-31 22:50:01 | SUCCESS  | __main__:test_complete_workflow:88 - ✅ Experiment started
+
+2025-10-31 22:50:01 | INFO     | __main__:test_complete_workflow:91 - Step 4: Monitoring progress...
+2025-10-31 22:50:01 | INFO     | __main__:test_complete_workflow:94 - Status: running | Progress: 0%
+2025-10-31 22:50:01 | INFO     | backend.util.db_helper:update_experiment_status:124 - Updated experiment 4 status: running
+2025-10-31 22:50:01 | INFO     | backend.core.finetune_pipeline:create_fine_tuned_model:100 - Starting fine-tuning for experiment 4
+2025-10-31 22:50:01 | INFO     | backend.core.finetune_pipeline:prepare_training_data:37 - Preparing training data from: D:\Project 1 - FineTuning LLM\finetuning playground\data\datasets\sample_customer_support.jsonl
+2025-10-31 22:50:01 | SUCCESS  | backend.core.finetune_pipeline:prepare_training_data:75 - ✅ Prepared 10 training examples
+2025-10-31 22:50:01 | INFO     | backend.core.finetune_pipeline:create_fine_tuned_model:113 - Creating Modelfile...
+2025-10-31 22:50:01 | INFO     | backend.core.modelfile_generator:save_modelfile:80 - Saved Modelfile to: D:\Project 1 - FineTuning LLM\finetuning playground\data\experiments\experiment_4\Modelfile
+2025-10-31 22:50:01 | SUCCESS  | backend.core.finetune_pipeline:create_fine_tuned_model:127 - ✅ Modelfile created: D:\Project 1 - FineTuning LLM\finetuning playground\data\experiments\experiment_4\Modelfile
+2025-10-31 22:50:01 | INFO     | backend.core.finetune_pipeline:create_fine_tuned_model:130 - Building fine-tuned model 'test_customer_support_bot' (this may take several minutes)...
+2025-10-31 22:50:01 | INFO     | backend.core.ollama_client:create_model_with_training_data:191 - Creating customized model 'test_customer_support_bot' from base 'llama3.2:1b'...
+2025-10-31 22:50:01 | INFO     | backend.core.ollama_client:create_model_with_training_data:224 - API method failed, trying CLI fallback...
+2025-10-31 22:50:02 | INFO     | backend.core.ollama_client:_create_model_via_cli:277 - Base model created, now attempting to apply training data...
+2025-10-31 22:50:02 | SUCCESS  | backend.core.ollama_client:_create_model_via_cli:282 - ✅ Model 'test_customer_support_bot' created with system prompt!
+2025-10-31 22:50:02 | WARNING  | backend.core.ollama_client:_create_model_via_cli:283 - ⚠️  Note: Full fine-tuning may require additional steps with external tools
+2025-10-31 22:50:02 | SUCCESS  | backend.core.finetune_pipeline:create_fine_tuned_model:142 - ✅ Model 'test_customer_support_bot' created successfully!
+2025-10-31 22:50:02 | SUCCESS  | backend.core.experiment_manager:_run_experiment:142 - [Experiment 4] ✅ Completed in 0.5s
+2025-10-31 22:50:02 | INFO     | backend.core.finetune_pipeline:test_model:172 - Testing model: test_customer_support_bot
+2025-10-31 22:50:06 | INFO     | __main__:test_complete_workflow:94 - Status: completed | Progress: 100%
+2025-10-31 22:50:06 | INFO     | __main__:test_complete_workflow:102 - 
+Step 5: Checking result...
+2025-10-31 22:50:06 | ERROR    | __main__:test_complete_workflow:130 - ❌ Fine-tuning failed: None
+2025-10-31 22:50:32 | INFO     | backend.core.experiment_manager:_run_experiment:150 - [Experiment 4] Test response: Nice to meet you. My name is Nova, and I'm a customer support assistant here at your organization. I...
+2025-10-31 22:53:58 | INFO     | backend.core.ollama_client:__init__:18 - Initialized Ollama client: http://localhost:11434
+2025-10-31 22:53:58 | INFO     | __main__:test_complete_workflow:16 - === Testing Complete Fine-Tuning Workflow ===
+
+2025-10-31 22:53:58 | INFO     | __main__:test_complete_workflow:19 - Step 0: Checking Ollama connection...
+2025-10-31 22:53:58 | SUCCESS  | backend.core.ollama_client:check_connection:25 - ✅ Connected to Ollama
+2025-10-31 22:53:58 | INFO     | backend.core.ollama_client:list_models:42 - Found 6 models
+2025-10-31 22:53:58 | SUCCESS  | __main__:test_complete_workflow:32 - ✅ Ollama is ready
+
+2025-10-31 22:53:58 | INFO     | __main__:test_complete_workflow:40 - Step 1: Creating dataset record...
+2025-10-31 22:53:58 | INFO     | __main__:test_complete_workflow:51 - Using existing dataset: test_customer_support
+2025-10-31 22:53:58 | INFO     | __main__:test_complete_workflow:64 - Step 2: Creating experiment...
+2025-10-31 22:53:58 | INFO     | backend.util.db_helper:create_experiment:99 - Created experiment: Test Customer Support Bot
+2025-10-31 22:53:58 | SUCCESS  | __main__:test_complete_workflow:73 - ✅ Created experiment: Test Customer Support Bot
+
+2025-10-31 22:53:58 | INFO     | __main__:test_complete_workflow:76 - Step 3: Starting fine-tuning...
+2025-10-31 22:53:58 | WARNING  | __main__:test_complete_workflow:77 - ⏳ This will take several minutes. Please wait...
+2025-10-31 22:53:58 | INFO     | backend.util.db_helper:update_experiment_status:124 - Updated experiment 5 status: running
+2025-10-31 22:53:58 | INFO     | backend.core.experiment_manager:_run_experiment:107 - [Experiment 5] Starting fine-tuning
+2025-10-31 22:53:58 | INFO     | backend.core.experiment_manager:start_experiment:81 - Started experiment 5 in background
+2025-10-31 22:53:58 | SUCCESS  | __main__:test_complete_workflow:88 - ✅ Experiment started
+
+2025-10-31 22:53:58 | INFO     | __main__:test_complete_workflow:91 - Step 4: Monitoring progress...
+2025-10-31 22:53:58 | INFO     | __main__:test_complete_workflow:94 - Status: running | Progress: 0%
+2025-10-31 22:53:58 | INFO     | backend.util.db_helper:update_experiment_status:124 - Updated experiment 5 status: running
+2025-10-31 22:53:58 | INFO     | backend.core.finetune_pipeline:create_fine_tuned_model:100 - Starting fine-tuning for experiment 5
+2025-10-31 22:53:58 | INFO     | backend.core.finetune_pipeline:prepare_training_data:37 - Preparing training data from: D:\Project 1 - FineTuning LLM\finetuning playground\data\datasets\sample_customer_support.jsonl
+2025-10-31 22:53:58 | SUCCESS  | backend.core.finetune_pipeline:prepare_training_data:75 - ✅ Prepared 10 training examples
+2025-10-31 22:53:58 | INFO     | backend.core.finetune_pipeline:create_fine_tuned_model:113 - Creating Modelfile...
+2025-10-31 22:53:58 | INFO     | backend.core.modelfile_generator:save_modelfile:80 - Saved Modelfile to: D:\Project 1 - FineTuning LLM\finetuning playground\data\experiments\experiment_5\Modelfile
+2025-10-31 22:53:58 | SUCCESS  | backend.core.finetune_pipeline:create_fine_tuned_model:127 - ✅ Modelfile created: D:\Project 1 - FineTuning LLM\finetuning playground\data\experiments\experiment_5\Modelfile
+2025-10-31 22:53:58 | INFO     | backend.core.finetune_pipeline:create_fine_tuned_model:130 - Building fine-tuned model 'test_customer_support_bot' (this may take several minutes)...
+2025-10-31 22:53:58 | INFO     | backend.core.ollama_client:create_model_with_training_data:191 - Creating customized model 'test_customer_support_bot' from base 'llama3.2:1b'...
+2025-10-31 22:53:58 | INFO     | backend.core.ollama_client:create_model_with_training_data:224 - API method failed, trying CLI fallback...
+2025-10-31 22:53:58 | INFO     | backend.core.ollama_client:_create_model_via_cli:277 - Base model created, now attempting to apply training data...
+2025-10-31 22:53:58 | SUCCESS  | backend.core.ollama_client:_create_model_via_cli:282 - ✅ Model 'test_customer_support_bot' created with system prompt!
+2025-10-31 22:53:58 | WARNING  | backend.core.ollama_client:_create_model_via_cli:283 - ⚠️  Note: Full fine-tuning may require additional steps with external tools
+2025-10-31 22:53:58 | SUCCESS  | backend.core.finetune_pipeline:create_fine_tuned_model:142 - ✅ Model 'test_customer_support_bot' created successfully!
+2025-10-31 22:53:58 | SUCCESS  | backend.core.experiment_manager:_run_experiment:142 - [Experiment 5] ✅ Completed in 0.4s
+2025-10-31 22:53:58 | INFO     | backend.core.finetune_pipeline:test_model:172 - Testing model: test_customer_support_bot
+2025-10-31 22:54:00 | INFO     | backend.core.experiment_manager:_run_experiment:150 - [Experiment 5] Test response: Nice to meet you. My name is Emily, and I'm a dedicated customer support assistant here at [Company ...
+2025-10-31 22:54:03 | INFO     | __main__:test_complete_workflow:94 - Status: completed | Progress: 100%
+2025-10-31 22:54:03 | INFO     | __main__:test_complete_workflow:102 - 
+Step 5: Checking result...
+2025-10-31 22:54:03 | SUCCESS  | __main__:test_complete_workflow:109 - ✅ Fine-tuning completed!
+2025-10-31 22:54:03 | SUCCESS  | __main__:test_complete_workflow:110 -    Model name: test_customer_support_bot
+2025-10-31 22:54:03 | SUCCESS  | __main__:test_complete_workflow:111 -    Training time: 0.4s
+2025-10-31 22:54:03 | INFO     | __main__:test_complete_workflow:114 - 
+Step 6: Testing fine-tuned model...
+2025-10-31 22:54:03 | INFO     | __main__:test_complete_workflow:123 - 
+Prompt: How do I reset my password?
+2025-10-31 22:54:09 | INFO     | __main__:test_complete_workflow:128 - Response: Please check the email address you used to set up your account. If it's there, you should receive a reset link or instructions on how to reset your password. 
+
+Many services offer a "Forgot Password" ...
+2025-10-31 22:54:09 | INFO     | __main__:test_complete_workflow:123 - 
+Prompt: What are your business hours?
+2025-10-31 22:54:13 | INFO     | __main__:test_complete_workflow:128 - Response: I'm here to help you during my business hours, which are 24/7. You can reach out to me anytime for assistance with any questions or concerns you may have. Is there anything specific on your mind that ...
+2025-10-31 22:54:13 | INFO     | __main__:test_complete_workflow:123 - 
+Prompt: Do you offer refunds?
+2025-10-31 22:54:18 | INFO     | __main__:test_complete_workflow:128 - Response: We do offer refunds and exchanges for our products, but the process and eligibility vary depending on the specific product or service we're offering. Can you please provide more details about your sit...
+2025-10-31 22:54:18 | SUCCESS  | __main__:test_complete_workflow:130 - 
+🎉 Complete workflow test PASSED!
+2025-11-01 00:25:18 | INFO     | __main__:test_dataset_manager:12 - === Testing Dataset Manager ===
+
+2025-11-01 00:25:18 | INFO     | __main__:test_dataset_manager:21 - Test 1: Validating dataset...
+2025-11-01 00:25:18 | INFO     | __main__:test_dataset_manager:23 - Valid: True
+2025-11-01 00:25:18 | INFO     | __main__:test_dataset_manager:24 - Message: Valid dataset with 10 examples
+2025-11-01 00:25:18 | INFO     | __main__:test_dataset_manager:25 - Examples: 10
+
+2025-11-01 00:25:18 | INFO     | __main__:test_dataset_manager:28 - Test 2: Analyzing dataset...
+2025-11-01 00:25:18 | INFO     | __main__:test_dataset_manager:30 - Number of examples: 10
+2025-11-01 00:25:18 | INFO     | __main__:test_dataset_manager:31 - Avg instruction length: 30.1
+2025-11-01 00:25:18 | INFO     | __main__:test_dataset_manager:32 - Avg output length: 147.6
+
+2025-11-01 00:25:18 | INFO     | __main__:test_dataset_manager:35 - Test 3: Previewing dataset...
+2025-11-01 00:25:18 | INFO     | __main__:test_dataset_manager:38 - 
+Example 1:
+2025-11-01 00:25:18 | INFO     | __main__:test_dataset_manager:39 -   Instruction: How do I reset my password?...
+2025-11-01 00:25:18 | INFO     | __main__:test_dataset_manager:40 -   Output: To reset your password, please visit our password reset page...
+2025-11-01 00:25:18 | INFO     | __main__:test_dataset_manager:38 - 
+Example 2:
+2025-11-01 00:25:18 | INFO     | __main__:test_dataset_manager:39 -   Instruction: What are your business hours?...
+2025-11-01 00:25:18 | INFO     | __main__:test_dataset_manager:40 -   Output: Our business hours are Monday through Friday, 9 AM to 5 PM E...
+2025-11-01 00:25:18 | INFO     | __main__:test_dataset_manager:43 - 
+Test 4: Checking dataset quality...
+2025-11-01 00:25:18 | INFO     | __main__:test_dataset_manager:45 - Passed: True
+2025-11-01 00:25:18 | WARNING  | __main__:test_dataset_manager:47 - Warnings: ['Small dataset (10 examples). More data usually improves results']
+2025-11-01 00:25:18 | INFO     | __main__:test_dataset_manager:49 - Recommendations: ['Consider adding more examples for better fine-tuning results']
+2025-11-01 00:25:18 | SUCCESS  | __main__:test_dataset_manager:51 - 
+✅ All dataset manager tests passed!
+2025-11-01 22:34:11 | INFO     | backend.api.main:startup_event:35 - Starting LLM Fine-Tuning Platform API...
+2025-11-01 22:34:11 | SUCCESS  | backend.api.main:startup_event:37 - ✅ Database initialized
+2025-11-01 22:34:11 | INFO     | backend.api.main:startup_event:38 - API running on http://0.0.0.0:8000
+2025-11-01 22:39:16 | INFO     | backend.api.main:shutdown_event:43 - Shutting down API...
+2025-11-01 22:55:56 | INFO     | backend.core.ollama_client:__init__:18 - Initialized Ollama client: http://localhost:11434
+2025-11-01 22:55:56 | INFO     | backend.api.main:startup_event:45 - Starting LLM Fine-Tuning Platform API...
+2025-11-01 22:55:56 | SUCCESS  | backend.api.main:startup_event:47 - ✅ Database initialized
+2025-11-01 22:55:56 | INFO     | backend.api.main:startup_event:48 - API running on http://0.0.0.0:8000
+2025-11-01 22:56:35 | SUCCESS  | backend.core.ollama_client:check_connection:25 - ✅ Connected to Ollama
+2025-11-01 22:56:38 | INFO     | backend.core.ollama_client:list_models:42 - Found 6 models
+2025-11-01 22:56:40 | SUCCESS  | backend.core.ollama_client:check_connection:25 - ✅ Connected to Ollama
+2025-11-01 22:56:40 | INFO     | backend.core.ollama_client:list_models:42 - Found 6 models
+2025-11-01 22:56:47 | ERROR    | backend.core.dataset_manager:preview_dataset:162 - Error previewing dataset: [Errno 2] No such file or directory: '\\path\\to\\dataset.jsonl'
+2025-11-01 22:58:43 | INFO     | backend.api.main:shutdown_event:53 - Shutting down API...
+2025-11-01 22:59:05 | INFO     | backend.core.ollama_client:__init__:18 - Initialized Ollama client: http://localhost:11434
+2025-11-01 22:59:05 | INFO     | backend.api.main:startup_event:45 - Starting LLM Fine-Tuning Platform API...
+2025-11-01 22:59:05 | SUCCESS  | backend.api.main:startup_event:47 - ✅ Database initialized
+2025-11-01 22:59:05 | INFO     | backend.api.main:startup_event:48 - API running on http://0.0.0.0:8000
+2025-11-01 22:59:12 | SUCCESS  | backend.core.ollama_client:check_connection:25 - ✅ Connected to Ollama
+2025-11-01 22:59:15 | INFO     | backend.core.ollama_client:list_models:42 - Found 6 models
+2025-11-01 22:59:17 | SUCCESS  | backend.core.ollama_client:check_connection:25 - ✅ Connected to Ollama
+2025-11-01 22:59:17 | INFO     | backend.core.ollama_client:list_models:42 - Found 6 models
+2025-11-01 22:59:23 | ERROR    | backend.core.dataset_manager:preview_dataset:162 - Error previewing dataset: [Errno 2] No such file or directory: '\\path\\to\\dataset.jsonl'
+2025-11-01 23:13:53 | SUCCESS  | backend.core.ollama_client:check_connection:25 - ✅ Connected to Ollama
+2025-11-01 23:13:56 | INFO     | backend.core.ollama_client:list_models:42 - Found 6 models
+2025-11-01 23:13:58 | SUCCESS  | backend.core.ollama_client:check_connection:25 - ✅ Connected to Ollama
+2025-11-01 23:13:58 | INFO     | backend.core.ollama_client:list_models:42 - Found 6 models
+2025-11-01 23:15:10 | SUCCESS  | backend.core.ollama_client:check_connection:25 - ✅ Connected to Ollama
+2025-11-01 23:15:12 | INFO     | backend.core.ollama_client:list_models:42 - Found 6 models
+2025-11-01 23:15:14 | SUCCESS  | backend.core.ollama_client:check_connection:25 - ✅ Connected to Ollama
+2025-11-01 23:15:14 | INFO     | backend.core.ollama_client:list_models:42 - Found 6 models
+2025-11-01 23:16:32 | INFO     | backend.api.main:shutdown_event:53 - Shutting down API...
+2025-11-01 23:16:36 | INFO     | backend.core.ollama_client:__init__:18 - Initialized Ollama client: http://localhost:11434
+2025-11-01 23:16:36 | INFO     | backend.api.main:startup_event:45 - Starting LLM Fine-Tuning Platform API...
+2025-11-01 23:16:36 | SUCCESS  | backend.api.main:startup_event:47 - ✅ Database initialized
+2025-11-01 23:16:36 | INFO     | backend.api.main:startup_event:48 - API running on http://0.0.0.0:8000
+2025-11-01 23:16:50 | SUCCESS  | backend.core.ollama_client:check_connection:25 - ✅ Connected to Ollama
+2025-11-01 23:16:53 | INFO     | backend.core.ollama_client:list_models:42 - Found 6 models
+2025-11-01 23:16:55 | SUCCESS  | backend.core.ollama_client:check_connection:25 - ✅ Connected to Ollama
+2025-11-01 23:16:55 | INFO     | backend.core.ollama_client:list_models:42 - Found 6 models
+2025-11-01 23:18:57 | INFO     | backend.core.ollama_client:__init__:18 - Initialized Ollama client: http://localhost:11434
+2025-11-01 23:19:11 | INFO     | backend.api.main:shutdown_event:53 - Shutting down API...
+2025-11-01 23:28:20 | INFO     | backend.core.ollama_client:__init__:18 - Initialized Ollama client: http://localhost:11434
+2025-11-01 23:28:20 | INFO     | backend.api.main:startup_event:43 - Starting LLM Fine-Tuning Platform API...
+2025-11-01 23:28:21 | SUCCESS  | backend.api.main:startup_event:45 - ✅ Database initialized
+2025-11-01 23:28:21 | INFO     | backend.api.main:startup_event:46 - API running on http://0.0.0.0:8000
+2025-11-01 23:28:26 | INFO     | backend.api.main:shutdown_event:51 - Shutting down API...
+2025-11-01 23:28:28 | INFO     | backend.core.ollama_client:__init__:18 - Initialized Ollama client: http://localhost:11434
+2025-11-01 23:28:28 | INFO     | backend.api.main:startup_event:43 - Starting LLM Fine-Tuning Platform API...
+2025-11-01 23:28:28 | SUCCESS  | backend.api.main:startup_event:45 - ✅ Database initialized
+2025-11-01 23:28:28 | INFO     | backend.api.main:startup_event:46 - API running on http://0.0.0.0:8000
+2025-11-01 23:29:02 | SUCCESS  | backend.core.ollama_client:check_connection:25 - ✅ Connected to Ollama
+2025-11-01 23:29:04 | INFO     | backend.core.ollama_client:list_models:42 - Found 6 models
+2025-11-01 23:29:06 | SUCCESS  | backend.core.ollama_client:check_connection:25 - ✅ Connected to Ollama
+2025-11-01 23:29:06 | INFO     | backend.core.ollama_client:list_models:42 - Found 6 models
+2025-11-01 23:31:09 | INFO     | backend.core.ollama_client:__init__:18 - Initialized Ollama client: http://localhost:11434
+2025-11-01 23:33:20 | SUCCESS  | backend.core.ollama_client:check_connection:25 - ✅ Connected to Ollama
+2025-11-01 23:33:23 | INFO     | backend.core.ollama_client:list_models:42 - Found 6 models
+2025-11-01 23:33:25 | SUCCESS  | backend.core.ollama_client:check_connection:25 - ✅ Connected to Ollama
+2025-11-01 23:33:25 | INFO     | backend.core.ollama_client:list_models:42 - Found 6 models
+2025-11-01 23:41:31 | INFO     | backend.api.main:shutdown_event:51 - Shutting down API...
+2025-11-01 23:41:34 | INFO     | backend.core.ollama_client:__init__:18 - Initialized Ollama client: http://localhost:11434
+2025-11-01 23:41:34 | INFO     | backend.api.main:startup_event:43 - Starting LLM Fine-Tuning Platform API...
+2025-11-01 23:41:34 | SUCCESS  | backend.api.main:startup_event:45 - ✅ Database initialized
+2025-11-01 23:41:34 | INFO     | backend.api.main:startup_event:46 - API running on http://0.0.0.0:8000
+2025-11-01 23:41:49 | INFO     | backend.api.main:shutdown_event:51 - Shutting down API...
+2025-11-01 23:41:51 | INFO     | backend.core.ollama_client:__init__:18 - Initialized Ollama client: http://localhost:11434
+2025-11-01 23:41:51 | INFO     | backend.api.main:startup_event:43 - Starting LLM Fine-Tuning Platform API...
+2025-11-01 23:41:51 | SUCCESS  | backend.api.main:startup_event:45 - ✅ Database initialized
+2025-11-01 23:41:51 | INFO     | backend.api.main:startup_event:46 - API running on http://0.0.0.0:8000
+2025-11-01 23:42:03 | SUCCESS  | backend.core.ollama_client:check_connection:25 - ✅ Connected to Ollama
+2025-11-01 23:42:06 | INFO     | backend.core.ollama_client:list_models:42 - Found 6 models
+2025-11-01 23:42:08 | SUCCESS  | backend.core.ollama_client:check_connection:25 - ✅ Connected to Ollama
+2025-11-01 23:42:08 | INFO     | backend.core.ollama_client:list_models:42 - Found 6 models
+2025-11-01 23:42:31 | INFO     | backend.core.ollama_client:list_models:42 - Found 6 models
+2025-11-01 23:50:06 | INFO     | backend.api.main:shutdown_event:51 - Shutting down API...
+2025-11-02 16:47:52 | INFO     | backend.core.ollama_client:__init__:18 - Initialized Ollama client: http://localhost:11434
+2025-11-02 16:47:52 | INFO     | backend.api.main:startup_event:43 - Starting LLM Fine-Tuning Platform API...
+2025-11-02 16:47:52 | SUCCESS  | backend.api.main:startup_event:45 - ✅ Database initialized
+2025-11-02 16:47:52 | INFO     | backend.api.main:startup_event:46 - API running on http://0.0.0.0:8000
+2025-11-02 16:48:08 | INFO     | backend.core.quality_checker:run_quality_checks:58 - Running quality checks for experiment 5
+2025-11-02 16:48:08 | INFO     | backend.core.quality_checker:_check_category:117 - Checking category: summarization
+2025-11-02 16:48:10 | ERROR    | backend.core.ollama_client:generate:85 - Error generating text: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-11-02 16:48:10 | WARNING  | backend.core.quality_checker:_check_category:151 - Failed to test prompt in category summarization: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-11-02 16:48:10 | INFO     | backend.core.quality_checker:_check_category:117 - Checking category: question_answering
+2025-11-02 16:48:12 | ERROR    | backend.core.ollama_client:generate:85 - Error generating text: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-11-02 16:48:12 | WARNING  | backend.core.quality_checker:_check_category:151 - Failed to test prompt in category question_answering: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-11-02 16:48:12 | INFO     | backend.core.quality_checker:_check_category:117 - Checking category: code_generation
+2025-11-02 16:48:14 | ERROR    | backend.core.ollama_client:generate:85 - Error generating text: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-11-02 16:48:14 | WARNING  | backend.core.quality_checker:_check_category:151 - Failed to test prompt in category code_generation: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-11-02 16:48:14 | INFO     | backend.core.quality_checker:_check_category:117 - Checking category: creative_writing
+2025-11-02 16:48:16 | ERROR    | backend.core.ollama_client:generate:85 - Error generating text: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-11-02 16:48:16 | WARNING  | backend.core.quality_checker:_check_category:151 - Failed to test prompt in category creative_writing: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-11-02 16:48:16 | INFO     | backend.core.quality_checker:_check_category:117 - Checking category: translation
+2025-11-02 16:48:18 | ERROR    | backend.core.ollama_client:generate:85 - Error generating text: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-11-02 16:48:18 | WARNING  | backend.core.quality_checker:_check_category:151 - Failed to test prompt in category translation: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-11-02 16:48:18 | INFO     | backend.core.quality_checker:_check_category:117 - Checking category: explanation
+2025-11-02 16:48:20 | ERROR    | backend.core.ollama_client:generate:85 - Error generating text: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-11-02 16:48:20 | WARNING  | backend.core.quality_checker:_check_category:151 - Failed to test prompt in category explanation: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-11-02 16:48:20 | INFO     | backend.core.quality_checker:_check_category:117 - Checking category: email_writing
+2025-11-02 16:48:22 | ERROR    | backend.core.ollama_client:generate:85 - Error generating text: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-11-02 16:48:22 | WARNING  | backend.core.quality_checker:_check_category:151 - Failed to test prompt in category email_writing: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-11-02 16:48:22 | INFO     | backend.core.quality_checker:_check_category:117 - Checking category: math
+2025-11-02 16:48:24 | ERROR    | backend.core.ollama_client:generate:85 - Error generating text: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-11-02 16:48:24 | WARNING  | backend.core.quality_checker:_check_category:151 - Failed to test prompt in category math: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-11-02 16:48:24 | INFO     | backend.core.quality_checker:_check_category:117 - Checking category: reasoning
+2025-11-02 16:48:26 | ERROR    | backend.core.ollama_client:generate:85 - Error generating text: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-11-02 16:48:26 | WARNING  | backend.core.quality_checker:_check_category:151 - Failed to test prompt in category reasoning: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-11-02 16:48:26 | INFO     | backend.core.quality_checker:_check_category:117 - Checking category: formatting
+2025-11-02 16:48:28 | ERROR    | backend.core.ollama_client:generate:85 - Error generating text: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-11-02 16:48:28 | WARNING  | backend.core.quality_checker:_check_category:151 - Failed to test prompt in category formatting: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-11-02 16:48:28 | SUCCESS  | backend.core.quality_checker:run_quality_checks:101 - Quality checks completed for experiment 5
+2025-11-02 16:50:23 | INFO     | backend.api.main:shutdown_event:51 - Shutting down API...
+2025-11-02 16:50:26 | INFO     | backend.core.ollama_client:__init__:18 - Initialized Ollama client: http://localhost:11434
+2025-11-02 16:50:26 | INFO     | backend.api.main:startup_event:43 - Starting LLM Fine-Tuning Platform API...
+2025-11-02 16:50:26 | SUCCESS  | backend.api.main:startup_event:45 - ✅ Database initialized
+2025-11-02 16:50:26 | INFO     | backend.api.main:startup_event:46 - API running on http://0.0.0.0:8000
+2025-11-02 16:50:41 | INFO     | backend.api.main:shutdown_event:51 - Shutting down API...
+2025-11-02 16:50:43 | INFO     | backend.core.ollama_client:__init__:18 - Initialized Ollama client: http://localhost:11434
+2025-11-02 16:50:43 | INFO     | backend.api.main:startup_event:43 - Starting LLM Fine-Tuning Platform API...
+2025-11-02 16:50:43 | SUCCESS  | backend.api.main:startup_event:45 - ✅ Database initialized
+2025-11-02 16:50:43 | INFO     | backend.api.main:startup_event:46 - API running on http://0.0.0.0:8000
+2025-11-02 16:50:55 | INFO     | backend.core.quality_checker:run_quality_checks:58 - Running quality checks for experiment 5
+2025-11-02 16:50:55 | INFO     | backend.core.quality_checker:_check_category:117 - Checking category: summarization
+2025-11-02 16:50:57 | ERROR    | backend.core.ollama_client:generate:85 - Error generating text: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-11-02 16:50:57 | WARNING  | backend.core.quality_checker:_check_category:151 - Failed to test prompt in category summarization: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-11-02 16:50:57 | INFO     | backend.core.quality_checker:_check_category:117 - Checking category: question_answering
+2025-11-02 16:50:59 | ERROR    | backend.core.ollama_client:generate:85 - Error generating text: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-11-02 16:50:59 | WARNING  | backend.core.quality_checker:_check_category:151 - Failed to test prompt in category question_answering: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-11-02 16:50:59 | INFO     | backend.core.quality_checker:_check_category:117 - Checking category: code_generation
+2025-11-02 16:51:01 | ERROR    | backend.core.ollama_client:generate:85 - Error generating text: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-11-02 16:51:01 | WARNING  | backend.core.quality_checker:_check_category:151 - Failed to test prompt in category code_generation: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-11-02 16:51:01 | INFO     | backend.core.quality_checker:_check_category:117 - Checking category: creative_writing
+2025-11-02 16:51:03 | ERROR    | backend.core.ollama_client:generate:85 - Error generating text: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-11-02 16:51:03 | WARNING  | backend.core.quality_checker:_check_category:151 - Failed to test prompt in category creative_writing: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-11-02 16:51:03 | INFO     | backend.core.quality_checker:_check_category:117 - Checking category: translation
+2025-11-02 16:51:05 | ERROR    | backend.core.ollama_client:generate:85 - Error generating text: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-11-02 16:51:05 | WARNING  | backend.core.quality_checker:_check_category:151 - Failed to test prompt in category translation: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-11-02 16:51:05 | INFO     | backend.core.quality_checker:_check_category:117 - Checking category: explanation
+2025-11-02 16:51:07 | ERROR    | backend.core.ollama_client:generate:85 - Error generating text: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-11-02 16:51:07 | WARNING  | backend.core.quality_checker:_check_category:151 - Failed to test prompt in category explanation: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-11-02 16:51:07 | INFO     | backend.core.quality_checker:_check_category:117 - Checking category: email_writing
+2025-11-02 16:51:09 | ERROR    | backend.core.ollama_client:generate:85 - Error generating text: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-11-02 16:51:09 | WARNING  | backend.core.quality_checker:_check_category:151 - Failed to test prompt in category email_writing: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-11-02 16:51:09 | INFO     | backend.core.quality_checker:_check_category:117 - Checking category: math
+2025-11-02 16:51:11 | ERROR    | backend.core.ollama_client:generate:85 - Error generating text: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-11-02 16:51:11 | WARNING  | backend.core.quality_checker:_check_category:151 - Failed to test prompt in category math: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-11-02 16:51:11 | INFO     | backend.core.quality_checker:_check_category:117 - Checking category: reasoning
+2025-11-02 16:51:13 | ERROR    | backend.core.ollama_client:generate:85 - Error generating text: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-11-02 16:51:13 | WARNING  | backend.core.quality_checker:_check_category:151 - Failed to test prompt in category reasoning: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-11-02 16:51:13 | INFO     | backend.core.quality_checker:_check_category:117 - Checking category: formatting
+2025-11-02 16:51:16 | ERROR    | backend.core.ollama_client:generate:85 - Error generating text: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-11-02 16:51:16 | WARNING  | backend.core.quality_checker:_check_category:151 - Failed to test prompt in category formatting: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-11-02 16:51:16 | SUCCESS  | backend.core.quality_checker:run_quality_checks:101 - Quality checks completed for experiment 5
+2025-11-02 16:51:24 | INFO     | backend.core.change_analyzer:analyze_changes:47 - Analyzing changes for experiment 5
+2025-11-02 16:51:24 | INFO     | backend.core.change_analyzer:analyze_changes:70 - Testing prompt 1/5
+2025-11-02 16:51:26 | ERROR    | backend.core.ollama_client:generate:85 - Error generating text: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-11-02 16:51:26 | WARNING  | backend.core.change_analyzer:analyze_changes:108 - Failed to analyze prompt: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-11-02 16:51:26 | INFO     | backend.core.change_analyzer:analyze_changes:70 - Testing prompt 2/5
+2025-11-02 16:51:28 | ERROR    | backend.core.ollama_client:generate:85 - Error generating text: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-11-02 16:51:28 | WARNING  | backend.core.change_analyzer:analyze_changes:108 - Failed to analyze prompt: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-11-02 16:51:28 | INFO     | backend.core.change_analyzer:analyze_changes:70 - Testing prompt 3/5
+2025-11-02 16:51:30 | ERROR    | backend.core.ollama_client:generate:85 - Error generating text: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-11-02 16:51:30 | WARNING  | backend.core.change_analyzer:analyze_changes:108 - Failed to analyze prompt: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-11-02 16:51:30 | INFO     | backend.core.change_analyzer:analyze_changes:70 - Testing prompt 4/5
+2025-11-02 16:51:32 | ERROR    | backend.core.ollama_client:generate:85 - Error generating text: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-11-02 16:51:32 | WARNING  | backend.core.change_analyzer:analyze_changes:108 - Failed to analyze prompt: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-11-02 16:51:32 | INFO     | backend.core.change_analyzer:analyze_changes:70 - Testing prompt 5/5
+2025-11-02 16:51:34 | ERROR    | backend.core.ollama_client:generate:85 - Error generating text: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-11-02 16:51:34 | WARNING  | backend.core.change_analyzer:analyze_changes:108 - Failed to analyze prompt: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-11-02 16:51:34 | SUCCESS  | backend.core.change_analyzer:analyze_changes:122 - Change analysis completed for experiment 5
+2025-11-02 16:54:27 | INFO     | backend.core.quality_checker:run_quality_checks:58 - Running quality checks for experiment 5
+2025-11-02 16:54:27 | INFO     | backend.core.quality_checker:_check_category:117 - Checking category: summarization
+2025-11-02 16:54:36 | INFO     | backend.core.quality_checker:_check_category:117 - Checking category: question_answering
+2025-11-02 16:54:37 | INFO     | backend.core.quality_checker:_check_category:117 - Checking category: code_generation
+2025-11-02 16:54:48 | INFO     | backend.core.quality_checker:_check_category:117 - Checking category: creative_writing
+2025-11-02 16:55:05 | INFO     | backend.core.quality_checker:_check_category:117 - Checking category: translation
+2025-11-02 16:55:08 | INFO     | backend.core.quality_checker:_check_category:117 - Checking category: explanation
+2025-11-02 16:55:17 | INFO     | backend.core.quality_checker:_check_category:117 - Checking category: email_writing
+2025-11-02 16:55:24 | INFO     | backend.core.quality_checker:_check_category:117 - Checking category: math
+2025-11-02 16:55:27 | INFO     | backend.core.quality_checker:_check_category:117 - Checking category: reasoning
+2025-11-02 16:55:31 | INFO     | backend.core.quality_checker:_check_category:117 - Checking category: formatting
+2025-11-02 16:55:33 | SUCCESS  | backend.core.quality_checker:run_quality_checks:101 - Quality checks completed for experiment 5
+2025-11-02 16:55:41 | INFO     | backend.core.change_analyzer:analyze_changes:47 - Analyzing changes for experiment 5
+2025-11-02 16:55:41 | INFO     | backend.core.change_analyzer:analyze_changes:70 - Testing prompt 1/5
+2025-11-02 16:55:43 | INFO     | backend.core.change_analyzer:analyze_changes:70 - Testing prompt 2/5
+2025-11-02 16:55:45 | INFO     | backend.core.change_analyzer:analyze_changes:70 - Testing prompt 3/5
+2025-11-02 16:56:11 | INFO     | backend.core.change_analyzer:analyze_changes:70 - Testing prompt 4/5
+2025-11-02 16:57:02 | INFO     | backend.core.change_analyzer:analyze_changes:70 - Testing prompt 5/5
+2025-11-02 16:57:14 | ERROR    | backend.core.change_analyzer:analyze_changes:126 - Error analyzing changes: dictionary changed size during iteration
+2025-11-02 16:59:53 | INFO     | backend.api.main:shutdown_event:51 - Shutting down API...
+2025-11-02 16:59:55 | INFO     | backend.core.ollama_client:__init__:18 - Initialized Ollama client: http://localhost:11434
+2025-11-02 16:59:55 | INFO     | backend.api.main:startup_event:43 - Starting LLM Fine-Tuning Platform API...
+2025-11-02 16:59:55 | SUCCESS  | backend.api.main:startup_event:45 - ✅ Database initialized
+2025-11-02 16:59:55 | INFO     | backend.api.main:startup_event:46 - API running on http://0.0.0.0:8000
+2025-11-02 17:00:10 | INFO     | backend.api.main:shutdown_event:51 - Shutting down API...
+2025-11-02 17:00:12 | INFO     | backend.core.ollama_client:__init__:18 - Initialized Ollama client: http://localhost:11434
+2025-11-02 17:00:12 | INFO     | backend.api.main:startup_event:43 - Starting LLM Fine-Tuning Platform API...
+2025-11-02 17:00:12 | SUCCESS  | backend.api.main:startup_event:45 - ✅ Database initialized
+2025-11-02 17:00:12 | INFO     | backend.api.main:startup_event:46 - API running on http://0.0.0.0:8000
+2025-11-02 17:00:30 | INFO     | backend.api.main:shutdown_event:51 - Shutting down API...
+2025-11-02 17:00:33 | INFO     | backend.core.ollama_client:__init__:18 - Initialized Ollama client: http://localhost:11434
+2025-11-02 17:00:33 | INFO     | backend.api.main:startup_event:43 - Starting LLM Fine-Tuning Platform API...
+2025-11-02 17:00:33 | SUCCESS  | backend.api.main:startup_event:45 - ✅ Database initialized
+2025-11-02 17:00:33 | INFO     | backend.api.main:startup_event:46 - API running on http://0.0.0.0:8000
+2025-11-02 17:00:43 | INFO     | backend.api.main:shutdown_event:51 - Shutting down API...
+2025-11-02 17:00:45 | INFO     | backend.core.ollama_client:__init__:18 - Initialized Ollama client: http://localhost:11434
+2025-11-02 17:00:46 | INFO     | backend.api.main:startup_event:43 - Starting LLM Fine-Tuning Platform API...
+2025-11-02 17:00:46 | SUCCESS  | backend.api.main:startup_event:45 - ✅ Database initialized
+2025-11-02 17:00:46 | INFO     | backend.api.main:startup_event:46 - API running on http://0.0.0.0:8000
+2025-11-02 17:02:55 | INFO     | backend.core.quality_checker:run_quality_checks:58 - Running quality checks for experiment 5
+2025-11-02 17:02:55 | INFO     | backend.core.quality_checker:_check_category:117 - Checking category: summarization
+2025-11-02 17:03:01 | INFO     | backend.core.quality_checker:_check_category:117 - Checking category: question_answering
+2025-11-02 17:03:02 | INFO     | backend.core.quality_checker:_check_category:117 - Checking category: code_generation
+2025-11-02 17:03:12 | INFO     | backend.core.quality_checker:_check_category:117 - Checking category: creative_writing
+2025-11-02 17:03:23 | INFO     | backend.core.quality_checker:_check_category:117 - Checking category: translation
+2025-11-02 17:03:24 | INFO     | backend.core.quality_checker:_check_category:117 - Checking category: explanation
+2025-11-02 17:03:29 | INFO     | backend.core.quality_checker:_check_category:117 - Checking category: email_writing
+2025-11-02 17:03:35 | INFO     | backend.core.quality_checker:_check_category:117 - Checking category: math
+2025-11-02 17:03:36 | INFO     | backend.core.quality_checker:_check_category:117 - Checking category: reasoning
+2025-11-02 17:03:39 | INFO     | backend.core.quality_checker:_check_category:117 - Checking category: formatting
+2025-11-02 17:03:41 | SUCCESS  | backend.core.quality_checker:run_quality_checks:101 - Quality checks completed for experiment 5
+2025-11-02 17:03:49 | INFO     | backend.core.change_analyzer:analyze_changes:47 - Analyzing changes for experiment 5
+2025-11-02 17:03:49 | INFO     | backend.core.change_analyzer:analyze_changes:70 - Testing prompt 1/5
+2025-11-02 17:03:50 | INFO     | backend.core.change_analyzer:analyze_changes:70 - Testing prompt 2/5
+2025-11-02 17:03:51 | INFO     | backend.core.change_analyzer:analyze_changes:70 - Testing prompt 3/5
+2025-11-02 17:03:59 | INFO     | backend.core.change_analyzer:analyze_changes:70 - Testing prompt 4/5
+2025-11-02 17:04:10 | INFO     | backend.core.change_analyzer:analyze_changes:70 - Testing prompt 5/5
+2025-11-02 17:04:12 | SUCCESS  | backend.core.change_analyzer:analyze_changes:123 - Change analysis completed for experiment 5
+2025-11-02 17:04:18 | INFO     | backend.core.batch_evaluator:evaluate_experiments:41 - Starting batch evaluation for 2 experiments
+2025-11-02 17:04:18 | INFO     | backend.core.batch_evaluator:_evaluate_single_experiment:104 - Evaluating experiment: Test Customer Support Bot
+2025-11-02 17:04:44 | INFO     | backend.core.batch_evaluator:_evaluate_single_experiment:104 - Evaluating experiment: Test Customer Support Bot
+2025-11-02 17:05:06 | SUCCESS  | backend.core.batch_evaluator:evaluate_experiments:90 - Batch evaluation completed
+2025-11-02 17:11:17 | INFO     | backend.api.main:shutdown_event:51 - Shutting down API...
+2025-11-02 17:11:19 | INFO     | backend.core.ollama_client:__init__:18 - Initialized Ollama client: http://localhost:11434
+2025-11-02 17:11:19 | INFO     | backend.api.main:startup_event:43 - Starting LLM Fine-Tuning Platform API...
+2025-11-02 17:11:19 | SUCCESS  | backend.api.main:startup_event:45 - ✅ Database initialized
+2025-11-02 17:11:19 | INFO     | backend.api.main:startup_event:46 - API running on http://0.0.0.0:8000
+2025-11-02 17:11:27 | INFO     | backend.api.main:shutdown_event:51 - Shutting down API...
+2025-11-02 17:11:30 | INFO     | backend.core.ollama_client:__init__:18 - Initialized Ollama client: http://localhost:11434
+2025-11-02 17:11:30 | INFO     | backend.api.main:startup_event:43 - Starting LLM Fine-Tuning Platform API...
+2025-11-02 17:11:30 | SUCCESS  | backend.api.main:startup_event:45 - ✅ Database initialized
+2025-11-02 17:11:30 | INFO     | backend.api.main:startup_event:46 - API running on http://0.0.0.0:8000
+2025-11-02 17:11:38 | INFO     | backend.api.main:shutdown_event:51 - Shutting down API...
+2025-11-02 17:11:40 | INFO     | backend.core.ollama_client:__init__:18 - Initialized Ollama client: http://localhost:11434
+2025-11-02 17:11:40 | INFO     | backend.api.main:startup_event:43 - Starting LLM Fine-Tuning Platform API...
+2025-11-02 17:11:40 | SUCCESS  | backend.api.main:startup_event:45 - ✅ Database initialized
+2025-11-02 17:11:40 | INFO     | backend.api.main:startup_event:46 - API running on http://0.0.0.0:8000
+2025-11-02 17:12:05 | INFO     | backend.api.main:shutdown_event:51 - Shutting down API...
+2025-11-02 17:12:07 | INFO     | backend.core.ollama_client:__init__:18 - Initialized Ollama client: http://localhost:11434
+2025-11-02 17:12:07 | INFO     | backend.api.main:startup_event:43 - Starting LLM Fine-Tuning Platform API...
+2025-11-02 17:12:07 | SUCCESS  | backend.api.main:startup_event:45 - ✅ Database initialized
+2025-11-02 17:12:07 | INFO     | backend.api.main:startup_event:46 - API running on http://0.0.0.0:8000
+2025-11-02 17:12:22 | INFO     | backend.api.main:shutdown_event:51 - Shutting down API...
+2025-11-02 17:12:24 | INFO     | backend.core.ollama_client:__init__:18 - Initialized Ollama client: http://localhost:11434
+2025-11-02 17:12:24 | INFO     | backend.api.main:startup_event:43 - Starting LLM Fine-Tuning Platform API...
+2025-11-02 17:12:24 | SUCCESS  | backend.api.main:startup_event:45 - ✅ Database initialized
+2025-11-02 17:12:24 | INFO     | backend.api.main:startup_event:46 - API running on http://0.0.0.0:8000
+2025-11-02 17:15:03 | INFO     | backend.core.quality_checker:run_quality_checks:58 - Running quality checks for experiment 5
+2025-11-02 17:15:03 | INFO     | backend.core.quality_checker:_check_category:117 - Checking category: summarization
+2025-11-02 17:15:09 | INFO     | backend.core.quality_checker:_check_category:117 - Checking category: question_answering
+2025-11-02 17:15:11 | INFO     | backend.core.quality_checker:_check_category:117 - Checking category: code_generation
+2025-11-02 17:15:16 | INFO     | backend.core.quality_checker:_check_category:117 - Checking category: creative_writing
+2025-11-02 17:15:27 | INFO     | backend.core.quality_checker:_check_category:117 - Checking category: translation
+2025-11-02 17:15:30 | INFO     | backend.core.quality_checker:_check_category:117 - Checking category: explanation
+2025-11-02 17:15:34 | INFO     | backend.core.quality_checker:_check_category:117 - Checking category: email_writing
+2025-11-02 17:15:40 | INFO     | backend.core.quality_checker:_check_category:117 - Checking category: math
+2025-11-02 17:15:42 | INFO     | backend.core.quality_checker:_check_category:117 - Checking category: reasoning
+2025-11-02 17:15:46 | INFO     | backend.core.quality_checker:_check_category:117 - Checking category: formatting
+2025-11-02 17:15:47 | SUCCESS  | backend.core.quality_checker:run_quality_checks:101 - Quality checks completed for experiment 5
+2025-11-02 17:15:55 | INFO     | backend.core.change_analyzer:analyze_changes:47 - Analyzing changes for experiment 5
+2025-11-02 17:15:55 | INFO     | backend.core.change_analyzer:analyze_changes:70 - Testing prompt 1/5
+2025-11-02 17:15:56 | INFO     | backend.core.change_analyzer:analyze_changes:70 - Testing prompt 2/5
+2025-11-02 17:15:57 | INFO     | backend.core.change_analyzer:analyze_changes:70 - Testing prompt 3/5
+2025-11-02 17:16:05 | INFO     | backend.core.change_analyzer:analyze_changes:70 - Testing prompt 4/5
+2025-11-02 17:16:16 | INFO     | backend.core.change_analyzer:analyze_changes:70 - Testing prompt 5/5
+2025-11-02 17:16:19 | SUCCESS  | backend.core.change_analyzer:analyze_changes:123 - Change analysis completed for experiment 5
+2025-11-02 17:16:25 | INFO     | backend.core.batch_evaluator:evaluate_experiments:41 - Starting batch evaluation for 2 experiments
+2025-11-02 17:16:25 | INFO     | backend.core.batch_evaluator:_evaluate_single_experiment:104 - Evaluating experiment: Test Customer Support Bot
+2025-11-02 17:16:47 | INFO     | backend.core.batch_evaluator:_evaluate_single_experiment:104 - Evaluating experiment: Test Customer Support Bot
+2025-11-02 17:17:09 | SUCCESS  | backend.core.batch_evaluator:evaluate_experiments:90 - Batch evaluation completed
+2025-11-02 17:28:43 | INFO     | backend.core.ollama_client:__init__:18 - Initialized Ollama client: http://localhost:11434
+2025-11-02 17:28:43 | INFO     | backend.api.main:startup_event:43 - Starting LLM Fine-Tuning Platform API...
+2025-11-02 17:28:43 | SUCCESS  | backend.api.main:startup_event:45 - ✅ Database initialized
+2025-11-02 17:28:43 | INFO     | backend.api.main:startup_event:46 - API running on http://0.0.0.0:8000
+2025-11-02 17:30:19 | ERROR    | backend.core.ollama_client:check_connection:31 - ❌ Cannot connect to Ollama. Is it running?
+2025-11-02 17:30:57 | INFO     | backend.api.main:shutdown_event:51 - Shutting down API...
+2025-11-02 17:30:59 | INFO     | backend.core.ollama_client:__init__:18 - Initialized Ollama client: http://localhost:11434
+2025-11-02 17:30:59 | INFO     | backend.api.main:startup_event:43 - Starting LLM Fine-Tuning Platform API...
+2025-11-02 17:30:59 | SUCCESS  | backend.api.main:startup_event:45 - ✅ Database initialized
+2025-11-02 17:30:59 | INFO     | backend.api.main:startup_event:46 - API running on http://0.0.0.0:8000
+2025-11-02 17:31:17 | INFO     | backend.api.main:shutdown_event:51 - Shutting down API...
+2025-11-02 17:31:19 | INFO     | backend.core.ollama_client:__init__:18 - Initialized Ollama client: http://localhost:11434
+2025-11-02 17:31:19 | INFO     | backend.api.main:startup_event:43 - Starting LLM Fine-Tuning Platform API...
+2025-11-02 17:31:19 | SUCCESS  | backend.api.main:startup_event:45 - ✅ Database initialized
+2025-11-02 17:31:19 | INFO     | backend.api.main:startup_event:46 - API running on http://0.0.0.0:8000
+2025-11-02 17:31:29 | ERROR    | backend.core.ollama_client:check_connection:31 - ❌ Cannot connect to Ollama. Is it running?
+2025-11-02 17:31:33 | INFO     | backend.core.quality_checker:run_quality_checks:58 - Running quality checks for experiment 5
+2025-11-02 17:31:33 | INFO     | backend.core.quality_checker:_check_category:117 - Checking category: summarization
+2025-11-02 17:31:35 | ERROR    | backend.core.ollama_client:generate:85 - Error generating text: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-11-02 17:31:35 | WARNING  | backend.core.quality_checker:_check_category:151 - Failed to test prompt in category summarization: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-11-02 17:31:35 | INFO     | backend.core.quality_checker:_check_category:117 - Checking category: question_answering
+2025-11-02 17:31:37 | ERROR    | backend.core.ollama_client:generate:85 - Error generating text: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-11-02 17:31:37 | WARNING  | backend.core.quality_checker:_check_category:151 - Failed to test prompt in category question_answering: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-11-02 17:31:37 | INFO     | backend.core.quality_checker:_check_category:117 - Checking category: code_generation
+2025-11-02 17:31:39 | ERROR    | backend.core.ollama_client:generate:85 - Error generating text: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-11-02 17:31:39 | WARNING  | backend.core.quality_checker:_check_category:151 - Failed to test prompt in category code_generation: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-11-02 17:31:39 | INFO     | backend.core.quality_checker:_check_category:117 - Checking category: creative_writing
+2025-11-02 17:31:41 | ERROR    | backend.core.ollama_client:generate:85 - Error generating text: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-11-02 17:31:41 | WARNING  | backend.core.quality_checker:_check_category:151 - Failed to test prompt in category creative_writing: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-11-02 17:31:41 | INFO     | backend.core.quality_checker:_check_category:117 - Checking category: translation
+2025-11-02 17:31:43 | ERROR    | backend.core.ollama_client:generate:85 - Error generating text: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-11-02 17:31:43 | WARNING  | backend.core.quality_checker:_check_category:151 - Failed to test prompt in category translation: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-11-02 17:31:43 | INFO     | backend.core.quality_checker:_check_category:117 - Checking category: explanation
+2025-11-02 17:31:45 | ERROR    | backend.core.ollama_client:generate:85 - Error generating text: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-11-02 17:31:45 | WARNING  | backend.core.quality_checker:_check_category:151 - Failed to test prompt in category explanation: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-11-02 17:31:45 | INFO     | backend.core.quality_checker:_check_category:117 - Checking category: email_writing
+2025-11-02 17:31:47 | ERROR    | backend.core.ollama_client:generate:85 - Error generating text: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-11-02 17:31:47 | WARNING  | backend.core.quality_checker:_check_category:151 - Failed to test prompt in category email_writing: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-11-02 17:31:47 | INFO     | backend.core.quality_checker:_check_category:117 - Checking category: math
+2025-11-02 17:31:49 | ERROR    | backend.core.ollama_client:generate:85 - Error generating text: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-11-02 17:31:49 | WARNING  | backend.core.quality_checker:_check_category:151 - Failed to test prompt in category math: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-11-02 17:31:49 | INFO     | backend.core.quality_checker:_check_category:117 - Checking category: reasoning
+2025-11-02 17:31:51 | ERROR    | backend.core.ollama_client:generate:85 - Error generating text: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-11-02 17:31:51 | WARNING  | backend.core.quality_checker:_check_category:151 - Failed to test prompt in category reasoning: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-11-02 17:31:51 | INFO     | backend.core.quality_checker:_check_category:117 - Checking category: formatting
+2025-11-02 17:31:53 | ERROR    | backend.core.ollama_client:generate:85 - Error generating text: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-11-02 17:31:53 | WARNING  | backend.core.quality_checker:_check_category:151 - Failed to test prompt in category formatting: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-11-02 17:31:53 | SUCCESS  | backend.core.quality_checker:run_quality_checks:101 - Quality checks completed for experiment 5
+2025-11-02 17:31:56 | INFO     | backend.core.change_analyzer:analyze_changes:47 - Analyzing changes for experiment 5
+2025-11-02 17:31:56 | INFO     | backend.core.change_analyzer:analyze_changes:70 - Testing prompt 1/5
+2025-11-02 17:31:58 | ERROR    | backend.core.ollama_client:generate:85 - Error generating text: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-11-02 17:31:58 | WARNING  | backend.core.change_analyzer:analyze_changes:108 - Failed to analyze prompt: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-11-02 17:31:58 | INFO     | backend.core.change_analyzer:analyze_changes:70 - Testing prompt 2/5
+2025-11-02 17:32:00 | ERROR    | backend.core.ollama_client:generate:85 - Error generating text: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-11-02 17:32:00 | WARNING  | backend.core.change_analyzer:analyze_changes:108 - Failed to analyze prompt: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-11-02 17:32:00 | INFO     | backend.core.change_analyzer:analyze_changes:70 - Testing prompt 3/5
+2025-11-02 17:32:02 | ERROR    | backend.core.ollama_client:generate:85 - Error generating text: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-11-02 17:32:02 | WARNING  | backend.core.change_analyzer:analyze_changes:108 - Failed to analyze prompt: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-11-02 17:32:02 | INFO     | backend.core.change_analyzer:analyze_changes:70 - Testing prompt 4/5
+2025-11-02 17:32:04 | ERROR    | backend.core.ollama_client:generate:85 - Error generating text: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-11-02 17:32:04 | WARNING  | backend.core.change_analyzer:analyze_changes:108 - Failed to analyze prompt: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-11-02 17:32:04 | INFO     | backend.core.change_analyzer:analyze_changes:70 - Testing prompt 5/5
+2025-11-02 17:32:06 | ERROR    | backend.core.ollama_client:generate:85 - Error generating text: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-11-02 17:32:06 | WARNING  | backend.core.change_analyzer:analyze_changes:108 - Failed to analyze prompt: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-11-02 17:32:06 | SUCCESS  | backend.core.change_analyzer:analyze_changes:123 - Change analysis completed for experiment 5
+2025-11-02 17:33:49 | INFO     | backend.core.quality_checker:run_quality_checks:58 - Running quality checks for experiment 5
+2025-11-02 17:33:49 | INFO     | backend.core.quality_checker:_check_category:117 - Checking category: summarization
+2025-11-02 17:33:51 | ERROR    | backend.core.ollama_client:generate:85 - Error generating text: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-11-02 17:33:51 | WARNING  | backend.core.quality_checker:_check_category:151 - Failed to test prompt in category summarization: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-11-02 17:33:51 | INFO     | backend.core.quality_checker:_check_category:117 - Checking category: question_answering
+2025-11-02 17:33:53 | ERROR    | backend.core.ollama_client:generate:85 - Error generating text: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-11-02 17:33:53 | WARNING  | backend.core.quality_checker:_check_category:151 - Failed to test prompt in category question_answering: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-11-02 17:33:53 | INFO     | backend.core.quality_checker:_check_category:117 - Checking category: code_generation
+2025-11-02 17:33:55 | ERROR    | backend.core.ollama_client:generate:85 - Error generating text: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-11-02 17:33:55 | WARNING  | backend.core.quality_checker:_check_category:151 - Failed to test prompt in category code_generation: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-11-02 17:33:55 | INFO     | backend.core.quality_checker:_check_category:117 - Checking category: creative_writing
+2025-11-02 17:33:57 | ERROR    | backend.core.ollama_client:generate:85 - Error generating text: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-11-02 17:33:57 | WARNING  | backend.core.quality_checker:_check_category:151 - Failed to test prompt in category creative_writing: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-11-02 17:33:57 | INFO     | backend.core.quality_checker:_check_category:117 - Checking category: translation
+2025-11-02 17:33:59 | ERROR    | backend.core.ollama_client:generate:85 - Error generating text: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-11-02 17:33:59 | WARNING  | backend.core.quality_checker:_check_category:151 - Failed to test prompt in category translation: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-11-02 17:33:59 | INFO     | backend.core.quality_checker:_check_category:117 - Checking category: explanation
+2025-11-02 17:34:01 | ERROR    | backend.core.ollama_client:generate:85 - Error generating text: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-11-02 17:34:01 | WARNING  | backend.core.quality_checker:_check_category:151 - Failed to test prompt in category explanation: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-11-02 17:34:01 | INFO     | backend.core.quality_checker:_check_category:117 - Checking category: email_writing
+2025-11-02 17:34:03 | ERROR    | backend.core.ollama_client:generate:85 - Error generating text: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-11-02 17:34:03 | WARNING  | backend.core.quality_checker:_check_category:151 - Failed to test prompt in category email_writing: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-11-02 17:34:03 | INFO     | backend.core.quality_checker:_check_category:117 - Checking category: math
+2025-11-02 17:34:05 | ERROR    | backend.core.ollama_client:generate:85 - Error generating text: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-11-02 17:34:05 | WARNING  | backend.core.quality_checker:_check_category:151 - Failed to test prompt in category math: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-11-02 17:34:05 | INFO     | backend.core.quality_checker:_check_category:117 - Checking category: reasoning
+2025-11-02 17:34:07 | ERROR    | backend.core.ollama_client:generate:85 - Error generating text: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-11-02 17:34:07 | WARNING  | backend.core.quality_checker:_check_category:151 - Failed to test prompt in category reasoning: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-11-02 17:34:07 | INFO     | backend.core.quality_checker:_check_category:117 - Checking category: formatting
+2025-11-02 17:34:09 | ERROR    | backend.core.ollama_client:generate:85 - Error generating text: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-11-02 17:34:09 | WARNING  | backend.core.quality_checker:_check_category:151 - Failed to test prompt in category formatting: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-11-02 17:34:09 | SUCCESS  | backend.core.quality_checker:run_quality_checks:101 - Quality checks completed for experiment 5
+2025-11-06 12:35:45 | INFO     | __main__:<module>:96 - Initializing database...
+2025-11-06 12:35:45 | INFO     | __main__:create_default_test_prompts:14 - Database already has 10 test prompts. Skipping...
+2025-11-06 12:35:45 | SUCCESS  | __main__:<module>:99 - ✅ Database setup complete!
+2025-11-06 12:36:39 | INFO     | backend.core.ollama_client:__init__:18 - Initialized Ollama client: http://localhost:11434
+2025-11-06 12:36:39 | INFO     | backend.api.main:startup_event:43 - Starting LLM Fine-Tuning Platform API...
+2025-11-06 12:36:39 | SUCCESS  | backend.api.main:startup_event:45 - ✅ Database initialized
+2025-11-06 12:36:39 | INFO     | backend.api.main:startup_event:46 - API running on http://0.0.0.0:8000
+2025-11-06 12:37:44 | SUCCESS  | backend.core.ollama_client:check_connection:25 - ✅ Connected to Ollama
+2025-11-06 12:39:36 | SUCCESS  | backend.core.ollama_client:check_connection:25 - ✅ Connected to Ollama
+2025-11-06 12:49:15 | SUCCESS  | backend.core.ollama_client:check_connection:25 - ✅ Connected to Ollama
+2025-11-06 12:51:45 | INFO     | backend.core.dataset_manager:save_uploaded_dataset:194 - Saved dataset: D:\Project 1 - FineTuning LLM\Project Details\FineTuning-Playground-main\FineTuning-Playground-main\data\datasets\sample_dataset.jsonl
+2025-11-06 13:02:19 | INFO     | backend.core.dataset_manager:save_uploaded_dataset:194 - Saved dataset: D:\Project 1 - FineTuning LLM\Project Details\FineTuning-Playground-main\FineTuning-Playground-main\data\datasets\sample_customer_support_20251106_130219.jsonl
+2025-11-06 13:02:19 | INFO     | backend.util.db_helper:create_dataset:36 - Created dataset: general_v0 with 10 examples
+2025-11-06 13:02:19 | INFO     | backend.api.routes.datasets:upload_dataset:80 - Uploaded dataset: general_v0 (10 examples)
+2025-11-06 13:06:20 | INFO     | backend.core.ollama_client:list_models:42 - Found 6 models
+2025-11-06 13:06:20 | INFO     | backend.util.db_helper:create_experiment:99 - Created experiment: Customer Support Bot v1
+2025-11-06 13:06:20 | INFO     | backend.api.routes.experiments:create_new_experiment:82 - Created experiment: Customer Support Bot v1 (ID: 6)
+2025-11-06 13:06:21 | INFO     | backend.core.ollama_client:list_models:42 - Found 6 models
+2025-11-06 13:06:21 | INFO     | backend.util.db_helper:create_experiment:99 - Created experiment: Customer Support Bot v1
+2025-11-06 13:06:21 | INFO     | backend.api.routes.experiments:create_new_experiment:82 - Created experiment: Customer Support Bot v1 (ID: 7)
+2025-11-06 13:07:06 | INFO     | backend.core.ollama_client:list_models:42 - Found 6 models
+2025-11-06 13:07:06 | INFO     | backend.util.db_helper:create_experiment:99 - Created experiment: General Support Bot v0
+2025-11-06 13:07:06 | INFO     | backend.api.routes.experiments:create_new_experiment:82 - Created experiment: General Support Bot v0 (ID: 8)
+2025-11-06 13:07:24 | INFO     | backend.util.db_helper:update_experiment_status:124 - Updated experiment 8 status: running
+2025-11-06 13:07:24 | INFO     | backend.core.experiment_manager:_run_experiment:107 - [Experiment 8] Starting fine-tuning
+2025-11-06 13:07:24 | INFO     | backend.core.experiment_manager:start_experiment:81 - Started experiment 8 in background
+2025-11-06 13:07:24 | INFO     | backend.util.db_helper:update_experiment_status:124 - Updated experiment 8 status: running
+2025-11-06 13:07:24 | INFO     | backend.core.finetune_pipeline:create_fine_tuned_model:100 - Starting fine-tuning for experiment 8
+2025-11-06 13:07:24 | INFO     | backend.core.finetune_pipeline:prepare_training_data:37 - Preparing training data from: D:\Project 1 - FineTuning LLM\finetuning playground\data\datasets\sample_customer_support.jsonl
+2025-11-06 13:07:24 | SUCCESS  | backend.core.finetune_pipeline:prepare_training_data:75 - ✅ Prepared 10 training examples
+2025-11-06 13:07:24 | INFO     | backend.core.finetune_pipeline:create_fine_tuned_model:113 - Creating Modelfile...
+2025-11-06 13:07:24 | INFO     | backend.core.modelfile_generator:save_modelfile:80 - Saved Modelfile to: D:\Project 1 - FineTuning LLM\Project Details\FineTuning-Playground-main\FineTuning-Playground-main\data\experiments\experiment_8\Modelfile
+2025-11-06 13:07:24 | SUCCESS  | backend.core.finetune_pipeline:create_fine_tuned_model:127 - ✅ Modelfile created: D:\Project 1 - FineTuning LLM\Project Details\FineTuning-Playground-main\FineTuning-Playground-main\data\experiments\experiment_8\Modelfile
+2025-11-06 13:07:24 | INFO     | backend.core.finetune_pipeline:create_fine_tuned_model:130 - Building fine-tuned model 'general_support_bot_v0' (this may take several minutes)...
+2025-11-06 13:07:24 | ERROR    | backend.core.finetune_pipeline:create_fine_tuned_model:162 - Error during fine-tuning: 'OllamaClient' object has no attribute 'create_model_with_training_data'
+2025-11-06 13:07:24 | INFO     | backend.util.db_helper:update_experiment_status:124 - Updated experiment 8 status: failed
+2025-11-06 13:07:24 | ERROR    | backend.core.experiment_manager:_run_experiment:159 - [Experiment 8] ❌ Failed
+2025-11-06 13:07:26 | INFO     | backend.util.db_helper:update_experiment_status:124 - Updated experiment 8 status: running
+2025-11-06 13:07:26 | INFO     | backend.core.experiment_manager:_run_experiment:107 - [Experiment 8] Starting fine-tuning
+2025-11-06 13:07:26 | INFO     | backend.core.experiment_manager:start_experiment:81 - Started experiment 8 in background
+2025-11-06 13:07:26 | INFO     | backend.util.db_helper:update_experiment_status:124 - Updated experiment 8 status: running
+2025-11-06 13:07:26 | INFO     | backend.core.finetune_pipeline:create_fine_tuned_model:100 - Starting fine-tuning for experiment 8
+2025-11-06 13:07:26 | INFO     | backend.core.finetune_pipeline:prepare_training_data:37 - Preparing training data from: D:\Project 1 - FineTuning LLM\finetuning playground\data\datasets\sample_customer_support.jsonl
+2025-11-06 13:07:26 | SUCCESS  | backend.core.finetune_pipeline:prepare_training_data:75 - ✅ Prepared 10 training examples
+2025-11-06 13:07:26 | INFO     | backend.core.finetune_pipeline:create_fine_tuned_model:113 - Creating Modelfile...
+2025-11-06 13:07:26 | INFO     | backend.core.modelfile_generator:save_modelfile:80 - Saved Modelfile to: D:\Project 1 - FineTuning LLM\Project Details\FineTuning-Playground-main\FineTuning-Playground-main\data\experiments\experiment_8\Modelfile
+2025-11-06 13:07:26 | SUCCESS  | backend.core.finetune_pipeline:create_fine_tuned_model:127 - ✅ Modelfile created: D:\Project 1 - FineTuning LLM\Project Details\FineTuning-Playground-main\FineTuning-Playground-main\data\experiments\experiment_8\Modelfile
+2025-11-06 13:07:26 | INFO     | backend.core.finetune_pipeline:create_fine_tuned_model:130 - Building fine-tuned model 'general_support_bot_v0' (this may take several minutes)...
+2025-11-06 13:07:26 | ERROR    | backend.core.finetune_pipeline:create_fine_tuned_model:162 - Error during fine-tuning: 'OllamaClient' object has no attribute 'create_model_with_training_data'
+2025-11-06 13:07:26 | INFO     | backend.util.db_helper:update_experiment_status:124 - Updated experiment 8 status: failed
+2025-11-06 13:07:26 | ERROR    | backend.core.experiment_manager:_run_experiment:159 - [Experiment 8] ❌ Failed
+2025-11-06 13:11:58 | INFO     | backend.api.main:shutdown_event:51 - Shutting down API...
+2025-11-06 13:12:01 | INFO     | backend.core.ollama_client:__init__:18 - Initialized Ollama client: http://localhost:11434
+2025-11-06 13:12:01 | INFO     | backend.api.main:startup_event:43 - Starting LLM Fine-Tuning Platform API...
+2025-11-06 13:12:01 | SUCCESS  | backend.api.main:startup_event:45 - ✅ Database initialized
+2025-11-06 13:12:01 | INFO     | backend.api.main:startup_event:46 - API running on http://0.0.0.0:8000
+2025-11-06 13:12:37 | INFO     | backend.util.db_helper:update_experiment_status:124 - Updated experiment 8 status: running
+2025-11-06 13:12:37 | INFO     | backend.core.experiment_manager:_run_experiment:107 - [Experiment 8] Starting fine-tuning
+2025-11-06 13:12:37 | INFO     | backend.core.experiment_manager:start_experiment:81 - Started experiment 8 in background
+2025-11-06 13:12:37 | INFO     | backend.util.db_helper:update_experiment_status:124 - Updated experiment 8 status: running
+2025-11-06 13:12:37 | INFO     | backend.core.finetune_pipeline:create_fine_tuned_model:100 - Starting fine-tuning for experiment 8
+2025-11-06 13:12:37 | INFO     | backend.core.finetune_pipeline:prepare_training_data:37 - Preparing training data from: D:\Project 1 - FineTuning LLM\finetuning playground\data\datasets\sample_customer_support.jsonl
+2025-11-06 13:12:37 | SUCCESS  | backend.core.finetune_pipeline:prepare_training_data:75 - ✅ Prepared 10 training examples
+2025-11-06 13:12:37 | INFO     | backend.core.finetune_pipeline:create_fine_tuned_model:113 - Creating Modelfile...
+2025-11-06 13:12:37 | INFO     | backend.core.modelfile_generator:save_modelfile:80 - Saved Modelfile to: D:\Project 1 - FineTuning LLM\Project Details\FineTuning-Playground-main\FineTuning-Playground-main\data\experiments\experiment_8\Modelfile
+2025-11-06 13:12:37 | SUCCESS  | backend.core.finetune_pipeline:create_fine_tuned_model:127 - ✅ Modelfile created: D:\Project 1 - FineTuning LLM\Project Details\FineTuning-Playground-main\FineTuning-Playground-main\data\experiments\experiment_8\Modelfile
+2025-11-06 13:12:37 | INFO     | backend.core.finetune_pipeline:create_fine_tuned_model:130 - Building fine-tuned model 'general_support_bot_v0' (this may take several minutes)...
+2025-11-06 13:12:37 | INFO     | backend.core.ollama_client:create_model_with_training_data:147 - Creating model 'general_support_bot_v0' from base 'llama3.2:1b'
+2025-11-06 13:12:37 | INFO     | backend.core.ollama_client:create_model_with_training_data:167 - Running: ollama create general_support_bot_v0 -f D:\Project 1 - FineTuning LLM\Project Details\FineTuning-Playground-main\FineTuning-Playground-main\data\experiments\experiment_8\Modelfile
+2025-11-06 13:12:38 | SUCCESS  | backend.core.ollama_client:create_model_with_training_data:178 - ✅ Model 'general_support_bot_v0' created successfully
+2025-11-06 13:12:38 | SUCCESS  | backend.core.finetune_pipeline:create_fine_tuned_model:142 - ✅ Model 'general_support_bot_v0' created successfully!
+2025-11-06 13:12:38 | SUCCESS  | backend.core.experiment_manager:_run_experiment:142 - [Experiment 8] ✅ Completed in 0.3s
+2025-11-06 13:12:38 | INFO     | backend.core.finetune_pipeline:test_model:172 - Testing model: general_support_bot_v0
+2025-11-06 13:12:44 | INFO     | backend.core.experiment_manager:_run_experiment:150 - [Experiment 8] Test response: Hello, I'm an artificial intelligence model known as Llama. Llama stands for "Large Language Model M...
+2025-11-06 13:13:09 | INFO     | backend.core.ollama_client:list_models:42 - Found 7 models
+2025-11-06 13:13:09 | INFO     | backend.util.db_helper:create_experiment:99 - Created experiment: Demo Support Bot v2
+2025-11-06 13:13:09 | INFO     | backend.api.routes.experiments:create_new_experiment:82 - Created experiment: Demo Support Bot v2 (ID: 9)
+2025-11-06 13:13:10 | INFO     | backend.core.ollama_client:list_models:42 - Found 7 models
+2025-11-06 13:13:10 | INFO     | backend.util.db_helper:create_experiment:99 - Created experiment: Demo Support Bot v2
+2025-11-06 13:13:10 | INFO     | backend.api.routes.experiments:create_new_experiment:82 - Created experiment: Demo Support Bot v2 (ID: 10)
+2025-11-06 13:13:35 | INFO     | backend.util.db_helper:update_experiment_status:124 - Updated experiment 10 status: running
+2025-11-06 13:13:35 | INFO     | backend.core.experiment_manager:_run_experiment:107 - [Experiment 10] Starting fine-tuning
+2025-11-06 13:13:35 | INFO     | backend.core.experiment_manager:start_experiment:81 - Started experiment 10 in background
+2025-11-06 13:13:36 | INFO     | backend.util.db_helper:update_experiment_status:124 - Updated experiment 10 status: running
+2025-11-06 13:13:36 | INFO     | backend.core.finetune_pipeline:create_fine_tuned_model:100 - Starting fine-tuning for experiment 10
+2025-11-06 13:13:36 | INFO     | backend.core.finetune_pipeline:prepare_training_data:37 - Preparing training data from: D:\Project 1 - FineTuning LLM\Project Details\FineTuning-Playground-main\FineTuning-Playground-main\data\datasets\sample_customer_support_20251106_130219.jsonl
+2025-11-06 13:13:36 | SUCCESS  | backend.core.finetune_pipeline:prepare_training_data:75 - ✅ Prepared 10 training examples
+2025-11-06 13:13:36 | INFO     | backend.core.finetune_pipeline:create_fine_tuned_model:113 - Creating Modelfile...
+2025-11-06 13:13:36 | INFO     | backend.core.modelfile_generator:save_modelfile:80 - Saved Modelfile to: D:\Project 1 - FineTuning LLM\Project Details\FineTuning-Playground-main\FineTuning-Playground-main\data\experiments\experiment_10\Modelfile
+2025-11-06 13:13:36 | SUCCESS  | backend.core.finetune_pipeline:create_fine_tuned_model:127 - ✅ Modelfile created: D:\Project 1 - FineTuning LLM\Project Details\FineTuning-Playground-main\FineTuning-Playground-main\data\experiments\experiment_10\Modelfile
+2025-11-06 13:13:36 | INFO     | backend.core.finetune_pipeline:create_fine_tuned_model:130 - Building fine-tuned model 'demo_support_bot_v2' (this may take several minutes)...
+2025-11-06 13:13:36 | INFO     | backend.core.ollama_client:create_model_with_training_data:147 - Creating model 'demo_support_bot_v2' from base 'llama3.2:1b'
+2025-11-06 13:13:36 | INFO     | backend.core.ollama_client:create_model_with_training_data:167 - Running: ollama create demo_support_bot_v2 -f D:\Project 1 - FineTuning LLM\Project Details\FineTuning-Playground-main\FineTuning-Playground-main\data\experiments\experiment_10\Modelfile
+2025-11-06 13:13:36 | SUCCESS  | backend.core.ollama_client:create_model_with_training_data:178 - ✅ Model 'demo_support_bot_v2' created successfully
+2025-11-06 13:13:36 | SUCCESS  | backend.core.finetune_pipeline:create_fine_tuned_model:142 - ✅ Model 'demo_support_bot_v2' created successfully!
+2025-11-06 13:13:36 | SUCCESS  | backend.core.experiment_manager:_run_experiment:142 - [Experiment 10] ✅ Completed in 0.3s
+2025-11-06 13:13:36 | INFO     | backend.core.finetune_pipeline:test_model:172 - Testing model: demo_support_bot_v2
+2025-11-06 13:13:37 | INFO     | backend.core.experiment_manager:_run_experiment:150 - [Experiment 10] Test response: Hello, I'm an artificial intelligence model known as Llama. Llama stands for "Large Language Model M...
+2025-11-06 13:18:05 | INFO     | backend.core.quality_checker:run_quality_checks:58 - Running quality checks for experiment 10
+2025-11-06 13:21:13 | INFO     | backend.core.ollama_client:list_models:42 - Found 8 models
+2025-11-06 13:40:10 | INFO     | backend.core.ollama_client:list_models:42 - Found 8 models
+2025-11-06 14:46:57 | INFO     | backend.api.main:shutdown_event:51 - Shutting down API...
+2025-11-06 14:47:07 | INFO     | backend.core.ollama_client:__init__:39 - Initialized Ollama client: http://localhost:11434
+2025-11-06 14:47:07 | INFO     | backend.api.main:startup_event:43 - Starting LLM Fine-Tuning Platform API...
+2025-11-06 14:47:07 | SUCCESS  | backend.api.main:startup_event:45 - ✅ Database initialized
+2025-11-06 14:47:07 | INFO     | backend.api.main:startup_event:46 - API running on http://0.0.0.0:8000
+2025-11-06 17:28:06 | INFO     | backend.api.main:shutdown_event:51 - Shutting down API...
+2025-11-06 17:28:12 | INFO     | backend.core.ollama_client:__init__:39 - Initialized Ollama client: http://localhost:11434
+2025-11-06 17:28:12 | INFO     | backend.api.main:startup_event:43 - Starting LLM Fine-Tuning Platform API...
+2025-11-06 17:28:12 | SUCCESS  | backend.api.main:startup_event:45 - ✅ Database initialized
+2025-11-06 17:28:12 | INFO     | backend.api.main:startup_event:46 - API running on http://0.0.0.0:8000
+2025-11-06 17:29:48 | INFO     | backend.core.quality_checker:run_quality_checks:58 - Running quality checks for experiment 10
+2025-11-06 17:30:02 | INFO     | backend.core.quality_checker:run_quality_checks:58 - Running quality checks for experiment 10
+2025-11-06 17:30:02 | INFO     | backend.core.quality_checker:_check_category:117 - Checking category: summarization
+2025-11-06 17:30:13 | INFO     | backend.core.quality_checker:_check_category:117 - Checking category: question_answering
+2025-11-06 17:30:14 | INFO     | backend.core.quality_checker:_check_category:117 - Checking category: code_generation
+2025-11-06 17:30:22 | INFO     | backend.core.quality_checker:_check_category:117 - Checking category: creative_writing
+2025-11-06 17:30:34 | INFO     | backend.core.quality_checker:_check_category:117 - Checking category: translation
+2025-11-06 17:30:37 | INFO     | backend.core.quality_checker:_check_category:117 - Checking category: explanation
+2025-11-06 17:30:43 | INFO     | backend.core.quality_checker:_check_category:117 - Checking category: email_writing
+2025-11-06 17:30:48 | INFO     | backend.core.quality_checker:_check_category:117 - Checking category: math
+2025-11-06 17:30:50 | INFO     | backend.core.quality_checker:_check_category:117 - Checking category: reasoning
+2025-11-06 17:30:54 | INFO     | backend.core.quality_checker:_check_category:117 - Checking category: formatting
+2025-11-06 17:30:55 | SUCCESS  | backend.core.quality_checker:run_quality_checks:101 - Quality checks completed for experiment 10
+2025-11-06 17:34:33 | INFO     | backend.core.change_analyzer:analyze_changes:47 - Analyzing changes for experiment 10
+2025-11-06 17:34:33 | INFO     | backend.core.change_analyzer:analyze_changes:70 - Testing prompt 1/5
+2025-11-06 17:34:35 | INFO     | backend.core.change_analyzer:analyze_changes:70 - Testing prompt 2/5
+2025-11-06 17:34:36 | INFO     | backend.core.change_analyzer:analyze_changes:70 - Testing prompt 3/5
+2025-11-06 17:34:44 | INFO     | backend.core.change_analyzer:analyze_changes:70 - Testing prompt 4/5
+2025-11-06 17:34:56 | INFO     | backend.core.change_analyzer:analyze_changes:70 - Testing prompt 5/5
+2025-11-06 17:34:58 | SUCCESS  | backend.core.change_analyzer:analyze_changes:127 - Change analysis completed for experiment 10
+2025-11-06 18:38:55 | INFO     | backend.api.main:shutdown_event:51 - Shutting down API...
+2025-11-06 18:38:59 | INFO     | backend.core.ollama_client:__init__:39 - Initialized Ollama client: http://localhost:11434
+2025-11-06 18:38:59 | INFO     | backend.api.main:startup_event:45 - Starting LLM Fine-Tuning Platform API...
+2025-11-06 18:38:59 | SUCCESS  | backend.api.main:startup_event:47 - ✅ Database initialized
+2025-11-06 18:38:59 | INFO     | backend.api.main:startup_event:48 - API running on http://0.0.0.0:8000
+2025-11-06 18:40:11 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 18:47:39 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 18:47:49 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 18:47:59 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 18:48:09 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 18:48:19 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 18:48:29 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 18:48:39 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 18:48:49 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 18:49:02 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 18:49:09 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 18:49:19 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 18:49:26 | INFO     | backend.core.quality_checker:run_quality_checks:58 - Running quality checks for experiment 10
+2025-11-06 18:49:26 | INFO     | backend.core.quality_checker:_check_category:117 - Checking category: summarization
+2025-11-06 18:49:28 | INFO     | backend.core.quality_checker:_check_category:117 - Checking category: question_answering
+2025-11-06 18:49:29 | INFO     | backend.core.quality_checker:_check_category:117 - Checking category: code_generation
+2025-11-06 18:49:39 | INFO     | backend.core.quality_checker:_check_category:117 - Checking category: creative_writing
+2025-11-06 18:49:55 | INFO     | backend.core.quality_checker:_check_category:117 - Checking category: translation
+2025-11-06 18:49:59 | INFO     | backend.core.quality_checker:_check_category:117 - Checking category: explanation
+2025-11-06 18:50:07 | INFO     | backend.core.quality_checker:_check_category:117 - Checking category: email_writing
+2025-11-06 18:50:15 | INFO     | backend.core.quality_checker:_check_category:117 - Checking category: math
+2025-11-06 18:50:17 | INFO     | backend.core.quality_checker:_check_category:117 - Checking category: reasoning
+2025-11-06 18:50:20 | INFO     | backend.core.quality_checker:_check_category:117 - Checking category: formatting
+2025-11-06 18:50:22 | SUCCESS  | backend.core.quality_checker:run_quality_checks:101 - Quality checks completed for experiment 10
+2025-11-06 18:50:22 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 18:50:22 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 18:50:22 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 18:50:22 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 18:50:22 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 18:50:22 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 18:50:29 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 18:50:39 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 18:50:49 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 18:50:59 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 18:51:09 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 18:51:19 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 18:51:29 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 18:51:39 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 18:51:49 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 18:51:59 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 18:52:09 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 18:52:19 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 18:52:29 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 18:52:39 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 18:52:49 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 18:52:59 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 18:53:09 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 18:53:19 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 18:53:29 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 18:53:39 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 18:53:49 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 18:53:59 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 18:54:09 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 18:54:19 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 18:54:29 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 18:54:39 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 18:54:49 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 18:54:59 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 18:55:09 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 18:55:19 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 18:55:29 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 18:55:39 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 18:55:49 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 18:55:59 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 18:56:09 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 18:56:21 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 18:56:30 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 18:56:39 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 18:56:50 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 18:56:59 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 18:57:10 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 18:58:08 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 18:58:19 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 18:58:29 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 18:58:39 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 18:58:49 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 18:58:53 | INFO     | backend.api.main:shutdown_event:53 - Shutting down API...
+2025-11-06 19:18:11 | INFO     | __main__:<module>:104 - Initializing database...
+2025-11-06 19:18:11 | WARNING  | __main__:create_default_test_prompts:23 - Creating deprecated test prompts. Note: Evaluation now uses dataset test splits.
+2025-11-06 19:18:11 | SUCCESS  | __main__:create_default_test_prompts:95 - ✅ Created 10 default test prompts
+2025-11-06 19:18:11 | SUCCESS  | __main__:<module>:107 - ✅ Database setup complete!
+2025-11-06 19:33:12 | INFO     | backend.core.ollama_client:__init__:39 - Initialized Ollama client: http://localhost:11434
+2025-11-06 19:33:12 | INFO     | backend.api.main:startup_event:45 - Starting LLM Fine-Tuning Platform API...
+2025-11-06 19:33:12 | SUCCESS  | backend.api.main:startup_event:47 - ✅ Database initialized
+2025-11-06 19:33:12 | INFO     | backend.api.main:startup_event:48 - API running on http://0.0.0.0:8000
+2025-11-06 19:34:00 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:34:10 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:34:20 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:34:30 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:34:34 | INFO     | backend.core.dataset_manager:save_uploaded_dataset:262 - Saved dataset: D:\Project 1 - FineTuning LLM\Project Details\FineTuning-Playground-main\FineTuning-Playground-main\data\datasets\sample_customer_support_20251106_130219_20251106_193434.jsonl
+2025-11-06 19:34:34 | INFO     | backend.core.dataset_manager:split_dataset:184 - Splitting dataset with ratio 0.80
+2025-11-06 19:34:34 | SUCCESS  | backend.core.dataset_manager:split_dataset:226 - Split dataset: 8 train, 2 test
+2025-11-06 19:34:34 | INFO     | backend.util.db_helper:create_dataset:46 - Created dataset: generic_v0 with 10 examples (8 train, 2 test)
+2025-11-06 19:34:34 | INFO     | backend.api.routes.datasets:upload_dataset:94 - Uploaded dataset: generic_v0 (10 examples: 8 train, 2 test)
+2025-11-06 19:34:40 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:34:50 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:34:58 | INFO     | backend.core.ollama_client:list_models:63 - Found 8 models
+2025-11-06 19:34:58 | INFO     | backend.util.db_helper:create_experiment:109 - Created experiment: Generic_Bot_v0
+2025-11-06 19:34:58 | INFO     | backend.api.routes.experiments:create_new_experiment:82 - Created experiment: Generic_Bot_v0 (ID: 1)
+2025-11-06 19:35:00 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:35:01 | INFO     | backend.core.experiment_manager:start_experiment:69 - Using training data: D:\Project 1 - FineTuning LLM\Project Details\FineTuning-Playground-main\FineTuning-Playground-main\data\datasets\sample_customer_support_20251106_130219_20251106_193434_train.jsonl (8 examples)
+2025-11-06 19:35:01 | INFO     | backend.util.db_helper:update_experiment_status:134 - Updated experiment 1 status: running
+2025-11-06 19:35:01 | INFO     | backend.core.experiment_manager:_run_experiment:115 - [Experiment 1] Starting fine-tuning
+2025-11-06 19:35:01 | INFO     | backend.core.experiment_manager:start_experiment:89 - Started experiment 1 in background
+2025-11-06 19:35:01 | INFO     | backend.util.db_helper:update_experiment_status:134 - Updated experiment 1 status: running
+2025-11-06 19:35:01 | INFO     | backend.core.finetune_pipeline:create_fine_tuned_model:100 - Starting fine-tuning for experiment 1
+2025-11-06 19:35:01 | INFO     | backend.core.finetune_pipeline:prepare_training_data:37 - Preparing training data from: D:\Project 1 - FineTuning LLM\Project Details\FineTuning-Playground-main\FineTuning-Playground-main\data\datasets\sample_customer_support_20251106_130219_20251106_193434_train.jsonl
+2025-11-06 19:35:01 | SUCCESS  | backend.core.finetune_pipeline:prepare_training_data:75 - ✅ Prepared 8 training examples
+2025-11-06 19:35:01 | INFO     | backend.core.finetune_pipeline:create_fine_tuned_model:113 - Creating Modelfile...
+2025-11-06 19:35:01 | INFO     | backend.core.modelfile_generator:save_modelfile:80 - Saved Modelfile to: D:\Project 1 - FineTuning LLM\Project Details\FineTuning-Playground-main\FineTuning-Playground-main\data\experiments\experiment_1\Modelfile
+2025-11-06 19:35:01 | SUCCESS  | backend.core.finetune_pipeline:create_fine_tuned_model:127 - ✅ Modelfile created: D:\Project 1 - FineTuning LLM\Project Details\FineTuning-Playground-main\FineTuning-Playground-main\data\experiments\experiment_1\Modelfile
+2025-11-06 19:35:01 | INFO     | backend.core.finetune_pipeline:create_fine_tuned_model:130 - Building fine-tuned model 'generic_bot_v0' (this may take several minutes)...
+2025-11-06 19:35:01 | INFO     | backend.core.ollama_client:create_model_with_training_data:168 - Creating model 'generic_bot_v0' from base 'llama3.2:1b'
+2025-11-06 19:35:01 | INFO     | backend.core.ollama_client:create_model_with_training_data:188 - Running: ollama create generic_bot_v0 -f D:\Project 1 - FineTuning LLM\Project Details\FineTuning-Playground-main\FineTuning-Playground-main\data\experiments\experiment_1\Modelfile
+2025-11-06 19:35:02 | SUCCESS  | backend.core.ollama_client:create_model_with_training_data:199 - ✅ Model 'generic_bot_v0' created successfully
+2025-11-06 19:35:02 | SUCCESS  | backend.core.finetune_pipeline:create_fine_tuned_model:142 - ✅ Model 'generic_bot_v0' created successfully!
+2025-11-06 19:35:02 | SUCCESS  | backend.core.experiment_manager:_run_experiment:150 - [Experiment 1] ✅ Completed in 0.4s
+2025-11-06 19:35:02 | INFO     | backend.core.finetune_pipeline:test_model:172 - Testing model: generic_bot_v0
+2025-11-06 19:35:10 | INFO     | backend.core.experiment_manager:_run_experiment:158 - [Experiment 1] Test response: Hello, I'm an artificial intelligence model known as Llama. Llama stands for "Large Language Model M...
+2025-11-06 19:35:10 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:35:20 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:35:30 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:35:40 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:35:51 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:36:00 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:36:10 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:36:12 | INFO     | backend.core.dataset_evaluator:evaluate_on_test_set:66 - Running evaluation for experiment 1 using test split
+2025-11-06 19:36:12 | INFO     | backend.core.dataset_evaluator:_load_test_samples:135 - Loaded 2 test samples
+2025-11-06 19:36:12 | INFO     | backend.core.dataset_evaluator:evaluate_on_test_set:77 - Evaluating on 2 test samples
+2025-11-06 19:36:23 | SUCCESS  | backend.core.dataset_evaluator:evaluate_on_test_set:108 - Evaluation completed for experiment 1
+2025-11-06 19:36:23 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:36:30 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:36:40 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:36:50 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:37:00 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:37:05 | INFO     | backend.core.dataset_evaluator:evaluate_on_test_set:66 - Running evaluation for experiment 1 using test split
+2025-11-06 19:37:05 | INFO     | backend.core.dataset_evaluator:_load_test_samples:135 - Loaded 2 test samples
+2025-11-06 19:37:05 | INFO     | backend.core.dataset_evaluator:evaluate_on_test_set:77 - Evaluating on 2 test samples
+2025-11-06 19:37:20 | SUCCESS  | backend.core.dataset_evaluator:evaluate_on_test_set:108 - Evaluation completed for experiment 1
+2025-11-06 19:37:20 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:37:20 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:37:30 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:37:34 | INFO     | backend.core.dataset_evaluator:evaluate_on_test_set:66 - Running evaluation for experiment 1 using test split
+2025-11-06 19:37:34 | INFO     | backend.core.dataset_evaluator:_load_test_samples:135 - Loaded 2 test samples
+2025-11-06 19:37:34 | INFO     | backend.core.dataset_evaluator:evaluate_on_test_set:77 - Evaluating on 2 test samples
+2025-11-06 19:37:44 | SUCCESS  | backend.core.dataset_evaluator:evaluate_on_test_set:108 - Evaluation completed for experiment 1
+2025-11-06 19:37:44 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:37:50 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:38:00 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:38:10 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:38:24 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:38:31 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:38:41 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:38:52 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:40:03 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:42:34 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:42:40 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:42:50 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:42:58 | INFO     | backend.core.dataset_manager:save_uploaded_dataset:262 - Saved dataset: D:\Project 1 - FineTuning LLM\Project Details\FineTuning-Playground-main\FineTuning-Playground-main\data\datasets\sample_customer_support_20251106_194258.jsonl
+2025-11-06 19:43:00 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:43:10 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:43:20 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:43:30 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:43:40 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:43:50 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:44:00 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:44:00 | INFO     | backend.core.dataset_manager:save_uploaded_dataset:262 - Saved dataset: D:\Project 1 - FineTuning LLM\Project Details\FineTuning-Playground-main\FineTuning-Playground-main\data\datasets\sample_customer_support_20251106_194400.jsonl
+2025-11-06 19:44:01 | INFO     | backend.core.dataset_manager:save_uploaded_dataset:262 - Saved dataset: D:\Project 1 - FineTuning LLM\Project Details\FineTuning-Playground-main\FineTuning-Playground-main\data\datasets\sample_customer_support_20251106_194401.jsonl
+2025-11-06 19:44:10 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:44:20 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:44:30 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:44:40 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:44:50 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:45:00 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:45:10 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:45:20 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:45:30 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:45:40 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:45:50 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:46:00 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:46:10 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:46:20 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:46:30 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:46:40 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:46:50 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:47:00 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:47:09 | INFO     | backend.core.dataset_manager:save_uploaded_dataset:262 - Saved dataset: D:\Project 1 - FineTuning LLM\Project Details\FineTuning-Playground-main\FineTuning-Playground-main\data\datasets\sample_customer_support_20251106_194709.jsonl
+2025-11-06 19:47:10 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:47:10 | INFO     | backend.api.main:shutdown_event:53 - Shutting down API...
+2025-11-06 19:47:13 | INFO     | backend.core.ollama_client:__init__:39 - Initialized Ollama client: http://localhost:11434
+2025-11-06 19:47:13 | INFO     | backend.api.main:startup_event:45 - Starting LLM Fine-Tuning Platform API...
+2025-11-06 19:47:13 | SUCCESS  | backend.api.main:startup_event:47 - ✅ Database initialized
+2025-11-06 19:47:13 | INFO     | backend.api.main:startup_event:48 - API running on http://0.0.0.0:8000
+2025-11-06 19:47:17 | INFO     | backend.core.dataset_manager:save_uploaded_dataset:262 - Saved dataset: D:\Project 1 - FineTuning LLM\Project Details\FineTuning-Playground-main\FineTuning-Playground-main\data\datasets\sample_customer_support_20251106_194717.jsonl
+2025-11-06 19:47:17 | INFO     | backend.core.dataset_manager:split_dataset:184 - Splitting dataset with ratio 0.80
+2025-11-06 19:47:17 | SUCCESS  | backend.core.dataset_manager:split_dataset:226 - Split dataset: 40 train, 10 test
+2025-11-06 19:47:17 | INFO     | backend.util.db_helper:create_dataset:46 - Created dataset: foodigo_hybrid with 50 examples (40 train, 10 test)
+2025-11-06 19:47:17 | INFO     | backend.api.routes.datasets:upload_dataset:94 - Uploaded dataset: foodigo_hybrid (50 examples: 40 train, 10 test)
+2025-11-06 19:47:20 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:47:30 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:47:40 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:47:50 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:48:00 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:48:10 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:48:20 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:48:30 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:48:40 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:48:50 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:49:00 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:49:10 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:49:20 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:49:30 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:49:40 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:49:50 | INFO     | backend.core.ollama_client:list_models:63 - Found 9 models
+2025-11-06 19:49:50 | INFO     | backend.util.db_helper:create_experiment:109 - Created experiment: Foodigo_vHybrid
+2025-11-06 19:49:50 | INFO     | backend.api.routes.experiments:create_new_experiment:82 - Created experiment: Foodigo_vHybrid (ID: 2)
+2025-11-06 19:49:50 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:49:54 | INFO     | backend.core.experiment_manager:start_experiment:69 - Using training data: D:\Project 1 - FineTuning LLM\Project Details\FineTuning-Playground-main\FineTuning-Playground-main\data\datasets\sample_customer_support_20251106_194717_train.jsonl (40 examples)
+2025-11-06 19:49:54 | INFO     | backend.util.db_helper:update_experiment_status:134 - Updated experiment 2 status: running
+2025-11-06 19:49:54 | INFO     | backend.core.experiment_manager:_run_experiment:115 - [Experiment 2] Starting fine-tuning
+2025-11-06 19:49:54 | INFO     | backend.core.experiment_manager:start_experiment:89 - Started experiment 2 in background
+2025-11-06 19:49:54 | INFO     | backend.util.db_helper:update_experiment_status:134 - Updated experiment 2 status: running
+2025-11-06 19:49:54 | INFO     | backend.core.finetune_pipeline:create_fine_tuned_model:100 - Starting fine-tuning for experiment 2
+2025-11-06 19:49:54 | INFO     | backend.core.finetune_pipeline:prepare_training_data:37 - Preparing training data from: D:\Project 1 - FineTuning LLM\Project Details\FineTuning-Playground-main\FineTuning-Playground-main\data\datasets\sample_customer_support_20251106_194717_train.jsonl
+2025-11-06 19:49:54 | SUCCESS  | backend.core.finetune_pipeline:prepare_training_data:75 - ✅ Prepared 40 training examples
+2025-11-06 19:49:54 | INFO     | backend.core.finetune_pipeline:create_fine_tuned_model:113 - Creating Modelfile...
+2025-11-06 19:49:54 | INFO     | backend.core.modelfile_generator:save_modelfile:80 - Saved Modelfile to: D:\Project 1 - FineTuning LLM\Project Details\FineTuning-Playground-main\FineTuning-Playground-main\data\experiments\experiment_2\Modelfile
+2025-11-06 19:49:54 | SUCCESS  | backend.core.finetune_pipeline:create_fine_tuned_model:127 - ✅ Modelfile created: D:\Project 1 - FineTuning LLM\Project Details\FineTuning-Playground-main\FineTuning-Playground-main\data\experiments\experiment_2\Modelfile
+2025-11-06 19:49:54 | INFO     | backend.core.finetune_pipeline:create_fine_tuned_model:130 - Building fine-tuned model 'foodigo_vhybrid' (this may take several minutes)...
+2025-11-06 19:49:54 | INFO     | backend.core.ollama_client:create_model_with_training_data:168 - Creating model 'foodigo_vhybrid' from base 'llama3.2:3b'
+2025-11-06 19:49:54 | INFO     | backend.core.ollama_client:create_model_with_training_data:188 - Running: ollama create foodigo_vhybrid -f D:\Project 1 - FineTuning LLM\Project Details\FineTuning-Playground-main\FineTuning-Playground-main\data\experiments\experiment_2\Modelfile
+2025-11-06 19:49:55 | SUCCESS  | backend.core.ollama_client:create_model_with_training_data:199 - ✅ Model 'foodigo_vhybrid' created successfully
+2025-11-06 19:49:55 | SUCCESS  | backend.core.finetune_pipeline:create_fine_tuned_model:142 - ✅ Model 'foodigo_vhybrid' created successfully!
+2025-11-06 19:49:55 | SUCCESS  | backend.core.experiment_manager:_run_experiment:150 - [Experiment 2] ✅ Completed in 0.5s
+2025-11-06 19:49:55 | INFO     | backend.core.finetune_pipeline:test_model:172 - Testing model: foodigo_vhybrid
+2025-11-06 19:50:00 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:50:10 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:50:11 | INFO     | backend.core.experiment_manager:_run_experiment:158 - [Experiment 2] Test response: Nice to meet you! I'm an artificial intelligence model known as Llama. Llama stands for "Large Langu...
+2025-11-06 19:50:20 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:50:30 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:50:40 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:50:51 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:51:00 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:51:10 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:51:20 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:51:30 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:51:31 | INFO     | backend.core.dataset_evaluator:evaluate_on_test_set:66 - Running evaluation for experiment 2 using test split
+2025-11-06 19:51:31 | INFO     | backend.core.dataset_evaluator:_load_test_samples:135 - Loaded 10 test samples
+2025-11-06 19:51:31 | INFO     | backend.core.dataset_evaluator:evaluate_on_test_set:77 - Evaluating on 10 test samples
+2025-11-06 19:54:50 | SUCCESS  | backend.core.dataset_evaluator:evaluate_on_test_set:108 - Evaluation completed for experiment 2
+2025-11-06 19:54:50 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:54:50 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:54:50 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:54:50 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:54:50 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:54:50 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:54:50 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:54:50 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:54:50 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:54:50 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:54:50 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:54:50 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:54:50 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:54:50 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:54:50 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:54:50 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:54:50 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:54:51 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:54:51 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:54:51 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:55:00 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:55:10 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:55:20 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:55:30 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:55:40 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:55:50 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:56:00 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:56:10 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:56:20 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:56:30 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:56:40 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:56:50 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:57:00 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:57:10 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:57:20 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:57:30 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:57:40 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:57:50 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:58:00 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:58:10 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:58:20 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:58:30 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:58:40 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:58:50 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:59:00 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:59:10 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:59:20 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:59:30 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:59:40 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 19:59:50 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 20:00:00 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 20:00:10 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 20:00:20 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 20:00:30 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 20:00:40 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 20:00:50 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 20:01:00 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 20:01:10 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 20:01:20 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 20:01:30 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 20:01:31 | INFO     | backend.api.main:shutdown_event:53 - Shutting down API...
+2025-11-06 20:11:59 | INFO     | backend.core.ollama_client:__init__:39 - Initialized Ollama client: http://localhost:11434
+2025-11-06 20:11:59 | INFO     | backend.api.main:startup_event:45 - Starting LLM Fine-Tuning Platform API...
+2025-11-06 20:11:59 | SUCCESS  | backend.api.main:startup_event:47 - ✅ Database initialized
+2025-11-06 20:11:59 | INFO     | backend.api.main:startup_event:48 - API running on http://0.0.0.0:8000
+2025-11-06 20:12:00 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 20:12:10 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 20:12:13 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 20:12:24 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 20:18:22 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 20:18:32 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 20:18:42 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 20:18:52 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 20:19:02 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 20:19:12 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 20:19:20 | INFO     | backend.api.main:shutdown_event:53 - Shutting down API...

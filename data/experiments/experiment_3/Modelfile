@@ -1,0 +1,8 @@
+FROM llama3.2:1b
+
+SYSTEM """You are a helpful customer support assistant."""
+
+PARAMETER temperature 0.7
+PARAMETER top_p 0.9
+
+ADAPTER D:\Project 1 - FineTuning LLM\finetuning playground\data\experiments\experiment_3\training_data.jsonl

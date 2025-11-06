@@ -1,0 +1,5 @@
+Model: generic_bot_v0
+Base Model: llama3.2:1b
+Created: 2025-11-06T19:35:02.299685
+Training Data: D:\Project 1 - FineTuning LLM\Project Details\FineTuning-Playground-main\FineTuning-Playground-main\data\experiments\experiment_1\training_data.jsonl
+System Prompt: None

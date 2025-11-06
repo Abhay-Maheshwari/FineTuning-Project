@@ -1,0 +1,40 @@
+{"prompt": "Explain the workflow for escalating a dispute to senior management.", "response": "If disputes are unresolved, cases are escalated to senior management for manual review and final decision."}
+{"prompt": "Describe the COD vs online payment reconciliation process.", "response": "COD reconciliation matches collected cash with delivery reports, while online payments are reconciled with bank records."}
+{"prompt": "How is a dispute resolved for a delivery issue?", "response": "Disputes are logged, investigated, evidence is reviewed, resolution is proposed, and refund or replacement is issued."}
+{"prompt": "Describe what happens when a customer fails automated verification.", "response": "If automated verification fails, the case is flagged for manual compliance review and additional documents are requested."}
+{"prompt": "How is mobile and email verification performed?", "response": "Mobile is verified using OTP and email is verified using a confirmation link sent to the customer."}
+{"prompt": "Generate a JSON response for a Tier 2 KYC verification success.", "response": "{\"status\": \"success\", \"tier\": 2, \"message\": \"KYC verified successfully\"}"}
+{"prompt": "Describe how a new B2B customer is registered and verified.", "response": "B2B customers register online, submit GST/PAN, undergo KYC verification, and are approved before transacting."}
+{"prompt": "What is the purpose of quality certificates in Tier 3 KYC?", "response": "Quality certificates confirm vendor product standards and are required for Tier 3 approval."}
+{"prompt": "How does the system handle a backordered item in a multi-item B2C order?", "response": "Backordered items are shipped separately once restocked, while other items are delivered immediately."}
+{"prompt": "How does the system process a B2B bulk order with credit approval?", "response": "System validates credit, reserves inventory, generates invoice, and schedules bulk shipment via logistics partner."}
+{"prompt": "What factors contribute to the risk scoring of a transaction?", "response": "Risk scoring considers transaction value, frequency, device fingerprint, location, and user history."}
+{"prompt": "What happens if a vendor\u2019s site verification fails?", "response": "If site verification fails, the vendor application is rejected or sent for further compliance checks."}
+{"prompt": "What are the benefits of premium KYC for vendors?", "response": "Premium KYC allows higher transaction limits, faster settlements, and eligibility for enterprise contracts."}
+{"prompt": "What is the daily and monthly transaction limit for Tier 1 KYC customers?", "response": "Daily limit is 50,000 INR and monthly limit is 200,000 INR for Tier 1 customers."}
+{"prompt": "Describe the machine learning approach to predictive fraud detection.", "response": "Machine learning models use labeled transaction data to classify future transactions as safe or suspicious."}
+{"prompt": "How is the fraud detection false-positive rate minimized?", "response": "False positives are minimized by combining machine learning with rule-based checks and periodic tuning."}
+{"prompt": "Explain how Aadhaar verification is performed with consent.", "response": "Aadhaar verification is done via OTP consent, followed by UIDAI validation of name, DOB, and address."}
+{"prompt": "How does ICAVE assign orders to warehouses for pick & pack?", "response": "Orders are assigned based on proximity, stock availability, and workload balancing among warehouses."}
+{"prompt": "Describe how historical behavior analysis helps in fraud prediction.", "response": "Historical analysis finds unusual deviations from past transaction patterns to predict fraud."}
+{"prompt": "Explain Tier 1 KYC for B2C customers.", "response": "Tier 1 KYC requires mobile and email verification with low daily and monthly transaction limits."}
+{"prompt": "Implement a function to verify a GST number using a hypothetical API.", "response": "def verify_gst(gst_number):\n    response = api_call('gst/verify', {'gst': gst_number})\n    return response['valid']"}
+{"prompt": "What is the order processing flow for a partially available inventory?", "response": "Available items are shipped immediately, missing items are backordered or refunded as per customer preference."}
+{"prompt": "Explain the role of device fingerprinting in fraud detection.", "response": "Device fingerprinting identifies unique device attributes to detect multiple accounts using the same device."}
+{"prompt": "Write a script to reconcile COD and online payments for vendors.", "response": "def reconcile(cod, online, records):\n    return cod + online == sum(records)"}
+{"prompt": "Provide a code snippet to check inventory and process a B2C multi-item order.", "response": "def process_order(order_items, inventory):\n    for item in order_items:\n        if inventory.get(item, 0) == 0:\n            return 'Out of stock'\n    return 'Order processed'"}
+{"prompt": "How does ICAVE detect suspicious transactions in real-time?", "response": "ICAVE uses rule-based checks, velocity limits, and anomaly detection to flag suspicious transactions in real-time."}
+{"prompt": "Explain how workflow engine retries failed verification steps.", "response": "Workflow engine retries failed steps using backoff intervals until success or escalation to manual review."}
+{"prompt": "Describe the vendor onboarding workflow from document submission to account activation.", "response": "Vendors submit documents, KYC verification is performed, compliance approval is given, and account is activated."}
+{"prompt": "Explain how partial fulfillment or substitutes are handled.", "response": "Partial fulfillment ships available items; substitutes are suggested based on inventory rules and customer consent."}
+{"prompt": "Write code to automate sending notifications to customers via email, SMS, and push.", "response": "def send_notifications(customer, message):\n    send_email(customer.email, message)\n    send_sms(customer.phone, message)\n    send_push(customer.device_id, message)"}
+{"prompt": "Write code to calculate daily transaction limits for B2C and B2B users.", "response": "def daily_limit(user_type):\n    return 50000 if user_type == 'B2C' else 200000"}
+{"prompt": "Explain what a velocity check is.", "response": "A velocity check limits the number or value of transactions a user can perform in a short time."}
+{"prompt": "How would the system respond to multiple high-value orders from the same device?", "response": "System flags the orders, applies velocity checks, and may hold them for manual review."}
+{"prompt": "Write a dispute resolution function handling delivery and payment issues.", "response": "def resolve_dispute(issue_type):\n    if issue_type == 'delivery':\n        return 'Refund or reship'\n    elif issue_type == 'payment':\n        return 'Reconcile payment'\n    else:\n        return 'Escalate to support'"}
+{"prompt": "How is GST verification automated in ICAVE?", "response": "GST verification is automated using APIs that validate GSTIN against the government database."}
+{"prompt": "Provide a function to assign orders to warehouses for pick & pack.", "response": "def assign_order(order, warehouses):\n    return min(warehouses, key=lambda w: w['load'])"}
+{"prompt": "Implement a function that flags suspicious high-frequency transactions.", "response": "def flag_suspicious(tx_times, threshold=5):\n    return len(tx_times) > threshold"}
+{"prompt": "Describe Tier 3 KYC for bulk purchase vendors.", "response": "Tier 3 KYC involves site verification, quality certification, compliance review, and higher transaction thresholds."}
+{"prompt": "How are notifications sent to customers during order processing?", "response": "Notifications are sent via SMS, email, and push at order placement, dispatch, and delivery."}
+{"prompt": "How are high-risk transactions handled automatically?", "response": "High-risk transactions are held, blocked, or require additional verification before processing."}

@@ -1,0 +1,5 @@
+Model: foodigo_vhybrid
+Base Model: llama3.2:3b
+Created: 2025-11-06T19:49:55.159692
+Training Data: D:\Project 1 - FineTuning LLM\Project Details\FineTuning-Playground-main\FineTuning-Playground-main\data\experiments\experiment_2\training_data.jsonl
+System Prompt: None

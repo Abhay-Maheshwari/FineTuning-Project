@@ -9,7 +9,7 @@ from pathlib import Path
 from backend.config import config
 from backend.util.logger import get_logger
 from backend.models import init_db
-from backend.api.routes import datasets, experiments, models, evaluation, comparisions
+from backend.api.routes import datasets, experiments, models, evaluation, comparisions, dataset_generation
 
 logger = get_logger(__name__)
 
@@ -37,6 +37,7 @@ app.include_router(experiments.router)
 app.include_router(models.router)
 app.include_router(evaluation.router)
 app.include_router(comparisions.router)
+app.include_router(dataset_generation.router)
 
 # Initialize database on startup
 @app.on_event("startup")

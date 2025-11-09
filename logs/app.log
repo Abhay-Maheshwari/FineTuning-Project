@@ -1192,3 +1192,167 @@ Test 4: Checking dataset quality...
 2025-11-06 20:19:02 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
 2025-11-06 20:19:12 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
 2025-11-06 20:19:20 | INFO     | backend.api.main:shutdown_event:53 - Shutting down API...
+2025-11-06 21:15:29 | INFO     | backend.core.ollama_client:__init__:39 - Initialized Ollama client: http://localhost:11434
+2025-11-06 21:15:29 | INFO     | backend.core.dataset_generator:__init__:25 - Initialized DatasetGenerator with model: llama3.2
+2025-11-06 21:15:29 | INFO     | backend.api.main:startup_event:46 - Starting LLM Fine-Tuning Platform API...
+2025-11-06 21:15:29 | SUCCESS  | backend.api.main:startup_event:48 - ✅ Database initialized
+2025-11-06 21:15:29 | INFO     | backend.api.main:startup_event:49 - API running on http://0.0.0.0:8000
+2025-11-06 21:15:36 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 21:15:46 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 21:15:47 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 21:15:57 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 21:16:08 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 21:16:18 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 21:16:28 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 21:16:38 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 21:16:48 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 21:16:58 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 21:17:06 | INFO     | backend.api.routes.dataset_generation:generate_dataset_from_text:51 - Generating dataset from 1726 characters of text
+2025-11-06 21:17:06 | INFO     | backend.core.dataset_generator:generate_from_text:196 - Starting dataset generation from text
+2025-11-06 21:17:06 | INFO     | backend.core.dataset_generator:chunk_text:61 - Split text into 1 chunks
+2025-11-06 21:17:06 | INFO     | backend.core.dataset_generator:generate_from_text:204 - Processing chunk 1/1
+2025-11-06 21:17:06 | ERROR    | backend.core.ollama_client:generate:106 - Error generating text: model 'mistral' not found
+2025-11-06 21:17:06 | ERROR    | backend.core.dataset_generator:generate_pairs_from_chunk:126 - Error generating pairs: model 'mistral' not found
+2025-11-06 21:17:06 | SUCCESS  | backend.core.dataset_generator:generate_from_text:213 - [OK] Generated 0 total pairs from text
+2025-11-06 21:17:06 | ERROR    | backend.api.routes.dataset_generation:generate_dataset_from_text:78 - Error generating dataset: 
+2025-11-06 21:17:15 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 21:17:17 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 21:17:22 | INFO     | backend.api.routes.dataset_generation:generate_dataset_from_text:51 - Generating dataset from 1726 characters of text
+2025-11-06 21:17:22 | INFO     | backend.core.dataset_generator:generate_from_text:196 - Starting dataset generation from text
+2025-11-06 21:17:22 | INFO     | backend.core.dataset_generator:chunk_text:61 - Split text into 1 chunks
+2025-11-06 21:17:22 | INFO     | backend.core.dataset_generator:generate_from_text:204 - Processing chunk 1/1
+2025-11-06 21:17:22 | ERROR    | backend.core.ollama_client:generate:106 - Error generating text: model 'mistral' not found
+2025-11-06 21:17:22 | ERROR    | backend.core.dataset_generator:generate_pairs_from_chunk:126 - Error generating pairs: model 'mistral' not found
+2025-11-06 21:17:22 | SUCCESS  | backend.core.dataset_generator:generate_from_text:213 - [OK] Generated 0 total pairs from text
+2025-11-06 21:17:22 | ERROR    | backend.api.routes.dataset_generation:generate_dataset_from_text:78 - Error generating dataset: 
+2025-11-06 21:17:25 | INFO     | backend.api.routes.dataset_generation:generate_dataset_from_text:51 - Generating dataset from 1726 characters of text
+2025-11-06 21:17:25 | INFO     | backend.core.dataset_generator:generate_from_text:196 - Starting dataset generation from text
+2025-11-06 21:17:25 | INFO     | backend.core.dataset_generator:chunk_text:61 - Split text into 1 chunks
+2025-11-06 21:17:25 | INFO     | backend.core.dataset_generator:generate_from_text:204 - Processing chunk 1/1
+2025-11-06 21:17:25 | ERROR    | backend.core.ollama_client:generate:106 - Error generating text: model 'llama3.2' not found
+2025-11-06 21:17:25 | ERROR    | backend.core.dataset_generator:generate_pairs_from_chunk:126 - Error generating pairs: model 'llama3.2' not found
+2025-11-06 21:17:25 | SUCCESS  | backend.core.dataset_generator:generate_from_text:213 - [OK] Generated 0 total pairs from text
+2025-11-06 21:17:25 | ERROR    | backend.api.routes.dataset_generation:generate_dataset_from_text:78 - Error generating dataset: 
+2025-11-06 21:18:27 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 21:18:27 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 21:18:37 | INFO     | backend.api.routes.dataset_generation:generate_dataset_from_text:51 - Generating dataset from 359 characters of text
+2025-11-06 21:18:37 | INFO     | backend.core.dataset_generator:generate_from_text:196 - Starting dataset generation from text
+2025-11-06 21:18:37 | INFO     | backend.core.dataset_generator:chunk_text:61 - Split text into 1 chunks
+2025-11-06 21:18:37 | INFO     | backend.core.dataset_generator:generate_from_text:204 - Processing chunk 1/1
+2025-11-06 21:18:37 | ERROR    | backend.core.ollama_client:generate:106 - Error generating text: model 'llama3.2' not found
+2025-11-06 21:18:37 | ERROR    | backend.core.dataset_generator:generate_pairs_from_chunk:126 - Error generating pairs: model 'llama3.2' not found
+2025-11-06 21:18:37 | SUCCESS  | backend.core.dataset_generator:generate_from_text:213 - [OK] Generated 0 total pairs from text
+2025-11-06 21:18:37 | ERROR    | backend.api.routes.dataset_generation:generate_dataset_from_text:78 - Error generating dataset: 
+2025-11-06 21:24:27 | INFO     | backend.api.main:shutdown_event:54 - Shutting down API...
+2025-11-06 21:24:29 | INFO     | backend.core.ollama_client:__init__:39 - Initialized Ollama client: http://localhost:11434
+2025-11-06 21:24:29 | INFO     | backend.core.dataset_generator:__init__:25 - Initialized DatasetGenerator with model: llama3.2
+2025-11-06 21:24:29 | INFO     | backend.api.main:startup_event:46 - Starting LLM Fine-Tuning Platform API...
+2025-11-06 21:24:29 | SUCCESS  | backend.api.main:startup_event:48 - ✅ Database initialized
+2025-11-06 21:24:29 | INFO     | backend.api.main:startup_event:49 - API running on http://0.0.0.0:8000
+2025-11-06 21:24:29 | INFO     | backend.api.main:shutdown_event:54 - Shutting down API...
+2025-11-06 21:24:31 | INFO     | backend.core.ollama_client:__init__:39 - Initialized Ollama client: http://localhost:11434
+2025-11-06 21:24:31 | INFO     | backend.core.dataset_generator:__init__:25 - Initialized DatasetGenerator with model: llama3.2
+2025-11-06 21:24:31 | INFO     | backend.api.main:startup_event:46 - Starting LLM Fine-Tuning Platform API...
+2025-11-06 21:24:31 | SUCCESS  | backend.api.main:startup_event:48 - ✅ Database initialized
+2025-11-06 21:24:31 | INFO     | backend.api.main:startup_event:49 - API running on http://0.0.0.0:8000
+2025-11-06 21:25:21 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 21:25:26 | INFO     | backend.api.routes.dataset_generation:generate_dataset_from_text:51 - Generating dataset from 359 characters of text using model: llama3.2
+2025-11-06 21:25:26 | INFO     | backend.core.dataset_generator:generate_from_text:246 - Starting dataset generation from text
+2025-11-06 21:25:26 | INFO     | backend.core.dataset_generator:chunk_text:61 - Split text into 1 chunks
+2025-11-06 21:25:26 | INFO     | backend.core.dataset_generator:generate_from_text:259 - Processing chunk 1/1
+2025-11-06 21:25:26 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 21:25:26 | INFO     | backend.core.ollama_client:list_models:63 - Found 10 models
+2025-11-06 21:25:26 | WARNING  | backend.core.dataset_generator:generate_from_text:271 - Error processing chunk 1: Model 'llama3.2' not found. Available models: foodigo_vhybrid:latest, generic_bot_v0:latest, demo_support_bot_v2:latest, general_support_bot_v0:latest, llama3.2:1b. Please install the model using: ollama pull llama3.2
+2025-11-06 21:25:26 | ERROR    | backend.api.routes.dataset_generation:generate_dataset_from_text:83 - Runtime error generating dataset: Model 'llama3.2' not found. Available models: foodigo_vhybrid:latest, generic_bot_v0:latest, demo_support_bot_v2:latest, general_support_bot_v0:latest, llama3.2:1b. Please install the model using: ollama pull llama3.2
+2025-11-06 21:29:04 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 21:29:04 | INFO     | backend.api.main:shutdown_event:54 - Shutting down API...
+2025-11-06 21:29:07 | INFO     | backend.core.ollama_client:__init__:39 - Initialized Ollama client: http://localhost:11434
+2025-11-06 21:29:07 | INFO     | backend.core.dataset_generator:__init__:25 - Initialized DatasetGenerator with model: llama3.2
+2025-11-06 21:29:07 | INFO     | backend.api.main:startup_event:46 - Starting LLM Fine-Tuning Platform API...
+2025-11-06 21:29:07 | SUCCESS  | backend.api.main:startup_event:48 - ✅ Database initialized
+2025-11-06 21:29:07 | INFO     | backend.api.main:startup_event:49 - API running on http://0.0.0.0:8000
+2025-11-06 21:29:07 | INFO     | backend.api.routes.dataset_generation:generate_dataset_from_text:51 - Generating dataset from 359 characters of text using model: llama3.2
+2025-11-06 21:29:07 | INFO     | backend.core.dataset_generator:generate_from_text:262 - Starting dataset generation from text
+2025-11-06 21:29:07 | INFO     | backend.core.dataset_generator:chunk_text:61 - Split text into 1 chunks
+2025-11-06 21:29:07 | INFO     | backend.core.dataset_generator:generate_from_text:275 - Processing chunk 1/1
+2025-11-06 21:29:07 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 21:29:07 | INFO     | backend.core.ollama_client:list_models:63 - Found 10 models
+2025-11-06 21:29:07 | INFO     | backend.core.dataset_generator:generate_pairs_from_chunk:143 - Using model: llama3.2:1b (requested: llama3.2)
+2025-11-06 21:29:16 | INFO     | backend.core.dataset_generator:generate_pairs_from_chunk:181 - Generated 4 valid pairs from chunk
+2025-11-06 21:29:16 | SUCCESS  | backend.core.dataset_generator:generate_from_text:309 - [OK] Generated 4 total pairs from text
+2025-11-06 21:29:16 | SUCCESS  | backend.api.routes.dataset_generation:generate_dataset_from_text:69 - [OK] Successfully generated 4 pairs
+2025-11-06 21:29:16 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 21:29:17 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 21:29:28 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 21:29:37 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 21:29:48 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 21:29:57 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 21:30:08 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 21:30:17 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 21:30:28 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 21:30:37 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 21:30:48 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 21:30:57 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 21:31:08 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 21:31:17 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 21:31:28 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 21:31:37 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 21:31:48 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 21:31:57 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 21:32:08 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 21:32:17 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 21:32:19 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 21:32:26 | INFO     | backend.api.routes.dataset_generation:generate_dataset_from_text:51 - Generating dataset from 359 characters of text using model: llama3.2
+2025-11-06 21:32:26 | INFO     | backend.core.dataset_generator:generate_from_text:262 - Starting dataset generation from text
+2025-11-06 21:32:26 | INFO     | backend.core.dataset_generator:chunk_text:61 - Split text into 1 chunks
+2025-11-06 21:32:26 | INFO     | backend.core.dataset_generator:generate_from_text:275 - Processing chunk 1/1
+2025-11-06 21:32:26 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 21:32:26 | INFO     | backend.core.ollama_client:list_models:63 - Found 10 models
+2025-11-06 21:32:26 | INFO     | backend.core.dataset_generator:generate_pairs_from_chunk:143 - Using model: llama3.2:1b (requested: llama3.2)
+2025-11-06 21:32:28 | INFO     | backend.core.dataset_generator:generate_pairs_from_chunk:181 - Generated 1 valid pairs from chunk
+2025-11-06 21:32:28 | SUCCESS  | backend.core.dataset_generator:generate_from_text:309 - [OK] Generated 1 total pairs from text
+2025-11-06 21:32:28 | SUCCESS  | backend.api.routes.dataset_generation:generate_dataset_from_text:69 - [OK] Successfully generated 1 pairs
+2025-11-06 21:32:29 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 21:32:38 | INFO     | backend.core.dataset_manager:save_uploaded_dataset:262 - Saved dataset: D:\Project 1 - FineTuning LLM\Project Details\FineTuning-Playground-main\FineTuning-Playground-main\data\datasets\python_v0.jsonl
+2025-11-06 21:32:38 | INFO     | backend.core.dataset_manager:split_dataset:184 - Splitting dataset with ratio 0.80
+2025-11-06 21:32:38 | SUCCESS  | backend.core.dataset_manager:split_dataset:226 - Split dataset: 0 train, 1 test
+2025-11-06 21:32:38 | INFO     | backend.util.db_helper:create_dataset:46 - Created dataset: python_v0 with 1 examples (0 train, 1 test)
+2025-11-06 21:32:38 | INFO     | backend.api.routes.datasets:upload_dataset:94 - Uploaded dataset: python_v0 (1 examples: 0 train, 1 test)
+2025-11-06 21:32:40 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 21:32:49 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 21:32:59 | SUCCESS  | backend.core.ollama_client:check_connection:46 - ✅ Connected to Ollama
+2025-11-06 21:37:47 | INFO     | backend.core.ollama_client:__init__:39 - Initialized Ollama client: http://localhost:11434
+2025-11-06 21:37:47 | INFO     | backend.core.dataset_generator:__init__:25 - Initialized DatasetGenerator with model: llama3.2
+2025-11-06 21:37:48 | INFO     | backend.api.main:startup_event:46 - Starting LLM Fine-Tuning Platform API...
+2025-11-06 21:37:48 | SUCCESS  | backend.api.main:startup_event:48 - ✅ Database initialized
+2025-11-06 21:37:48 | INFO     | backend.api.main:startup_event:49 - API running on http://0.0.0.0:8000
+2025-11-06 21:38:41 | INFO     | backend.api.main:shutdown_event:54 - Shutting down API...
+2025-11-09 00:34:08 | INFO     | backend.core.ollama_client:__init__:39 - Initialized Ollama client: http://localhost:11434
+2025-11-09 00:34:08 | INFO     | backend.core.dataset_generator:__init__:25 - Initialized DatasetGenerator with model: llama3.2
+2025-11-09 00:34:08 | INFO     | backend.api.main:startup_event:46 - Starting LLM Fine-Tuning Platform API...
+2025-11-09 00:34:08 | SUCCESS  | backend.api.main:startup_event:48 - ✅ Database initialized
+2025-11-09 00:34:08 | INFO     | backend.api.main:startup_event:49 - API running on http://0.0.0.0:8000
+2025-11-09 00:34:29 | ERROR    | backend.core.ollama_client:check_connection:52 - ❌ Cannot connect to Ollama. Is it running?
+2025-11-09 00:34:39 | ERROR    | backend.core.ollama_client:check_connection:52 - ❌ Cannot connect to Ollama. Is it running?
+2025-11-09 00:34:49 | ERROR    | backend.core.ollama_client:check_connection:52 - ❌ Cannot connect to Ollama. Is it running?
+2025-11-09 00:34:59 | ERROR    | backend.core.ollama_client:check_connection:52 - ❌ Cannot connect to Ollama. Is it running?
+2025-11-09 00:35:09 | ERROR    | backend.core.ollama_client:check_connection:52 - ❌ Cannot connect to Ollama. Is it running?
+2025-11-09 00:35:19 | ERROR    | backend.core.ollama_client:check_connection:52 - ❌ Cannot connect to Ollama. Is it running?
+2025-11-09 00:35:29 | ERROR    | backend.core.ollama_client:check_connection:52 - ❌ Cannot connect to Ollama. Is it running?
+2025-11-09 00:35:39 | ERROR    | backend.core.ollama_client:check_connection:52 - ❌ Cannot connect to Ollama. Is it running?
+2025-11-09 00:35:49 | ERROR    | backend.core.ollama_client:check_connection:52 - ❌ Cannot connect to Ollama. Is it running?
+2025-11-09 00:35:59 | ERROR    | backend.core.ollama_client:check_connection:52 - ❌ Cannot connect to Ollama. Is it running?
+2025-11-09 00:36:09 | ERROR    | backend.core.ollama_client:check_connection:52 - ❌ Cannot connect to Ollama. Is it running?
+2025-11-09 00:36:19 | ERROR    | backend.core.ollama_client:check_connection:52 - ❌ Cannot connect to Ollama. Is it running?
+2025-11-09 00:36:29 | ERROR    | backend.core.ollama_client:check_connection:52 - ❌ Cannot connect to Ollama. Is it running?
+2025-11-09 00:36:39 | ERROR    | backend.core.ollama_client:check_connection:52 - ❌ Cannot connect to Ollama. Is it running?
+2025-11-09 00:36:49 | ERROR    | backend.core.ollama_client:check_connection:52 - ❌ Cannot connect to Ollama. Is it running?
+2025-11-09 00:36:59 | ERROR    | backend.core.ollama_client:check_connection:52 - ❌ Cannot connect to Ollama. Is it running?
+2025-11-09 00:37:09 | ERROR    | backend.core.ollama_client:check_connection:52 - ❌ Cannot connect to Ollama. Is it running?
+2025-11-09 00:37:19 | ERROR    | backend.core.ollama_client:check_connection:52 - ❌ Cannot connect to Ollama. Is it running?
+2025-11-09 00:37:29 | ERROR    | backend.core.ollama_client:check_connection:52 - ❌ Cannot connect to Ollama. Is it running?
+2025-11-09 00:37:39 | ERROR    | backend.core.ollama_client:check_connection:52 - ❌ Cannot connect to Ollama. Is it running?
+2025-11-09 00:37:49 | ERROR    | backend.core.ollama_client:check_connection:52 - ❌ Cannot connect to Ollama. Is it running?
+2025-11-09 00:37:59 | ERROR    | backend.core.ollama_client:check_connection:52 - ❌ Cannot connect to Ollama. Is it running?
+2025-11-09 00:38:09 | ERROR    | backend.core.ollama_client:check_connection:52 - ❌ Cannot connect to Ollama. Is it running?
+2025-11-09 00:38:19 | ERROR    | backend.core.ollama_client:check_connection:52 - ❌ Cannot connect to Ollama. Is it running?

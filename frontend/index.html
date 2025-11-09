@@ -126,7 +126,8 @@
                 LayoutDashboard: <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" className={className}><rect x="3" y="3" width="7" height="9"></rect><rect x="14" y="3" width="7" height="5"></rect><rect x="14" y="12" width="7" height="9"></rect><rect x="3" y="16" width="7" height="5"></rect></svg>,
                 FlaskConical: <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" className={className}><path d="M10 2v6.5"></path><path d="M14 2v6.5"></path><path d="M8.5 2h7"></path><path d="M7 16.79a7.5 7.5 0 0 1 10 0V22H7v-5.21z"></path><path d="M7 16.79a7.5 7.5 0 0 1 10 0"></path></svg>,
                 TestTube2: <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" className={className}><path d="M21 7 6.82 21.18a2.83 2.83 0 0 1-3.99-.01l-.04-.04a2.83 2.83 0 0 1 0-4L17 3"></path><path d="m16 2 6 6"></path><path d="M12 16H4"></path></svg>,
-                ChartBar: <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" className={className}><line x1="12" y1="20" x2="12" y2="10"></line><line x1="18" y1="20" x2="18" y2="4"></line><line x1="6" y1="20" x2="6" y2="16"></line></svg>
+                ChartBar: <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" className={className}><line x1="12" y1="20" x2="12" y2="10"></line><line x1="18" y1="20" x2="18" y2="4"></line><line x1="6" y1="20" x2="6" y2="16"></line></svg>,
+                Sparkles: <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" className={className}><path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"></path><path d="M5 3v4"></path><path d="M19 17v4"></path><path d="M3 5h4"></path><path d="M17 19h4"></path></svg>
             };
             return icons[name] || <span className={className}>?</span>;
         };
@@ -143,6 +144,7 @@
         const IconFlaskConical = (props) => <Icon name="FlaskConical" {...props} />;
         const IconTestTube2 = (props) => <Icon name="TestTube2" {...props} />;
         const IconChartBar = (props) => <Icon name="ChartBar" {...props} />;
+        const IconSparkles = (props) => <Icon name="Sparkles" {...props} />;
         
         // Notification Component
         const Notification = ({ message, type, onClose }) => {
@@ -453,6 +455,357 @@
                             </table>
                         </div>
                     </div>
+                </div>
+            );
+        };
+        
+        // Dataset Generation Component
+        const DatasetGeneration = ({ onSave }) => {
+            const [inputText, setInputText] = useState('');
+            const [generating, setGenerating] = useState(false);
+            const [generatedPairs, setGeneratedPairs] = useState([]);
+            const [maxPairs, setMaxPairs] = useState(20);
+            const [modelName, setModelName] = useState('llama3.2');
+            const [datasetName, setDatasetName] = useState('');
+            const [description, setDescription] = useState('');
+            const [saving, setSaving] = useState(false);
+            const [editingPair, setEditingPair] = useState(null);
+            
+            const handleGenerate = async () => {
+                if (!inputText || inputText.trim().length < 20) {
+                    alert('Please enter at least 20 characters of text');
+                    return;
+                }
+                
+                setGenerating(true);
+                try {
+                    const res = await fetch(`${API_BASE_URL}/datasets/generate`, {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify({
+                            text: inputText,
+                            model_name: modelName,
+                            max_pairs: maxPairs
+                        })
+                    });
+                    
+                    if (!res.ok) {
+                        const error = await res.json();
+                        throw new Error(error.detail || 'Generation failed');
+                    }
+                    
+                    const data = await res.json();
+                    setGeneratedPairs(data.pairs || []);
+                } catch (error) {
+                    console.error('Generation error:', error);
+                    alert('Failed to generate dataset: ' + error.message);
+                } finally {
+                    setGenerating(false);
+                }
+            };
+            
+            const handleSaveDataset = async () => {
+                // Validate inputs
+                if (!datasetName || !datasetName.trim()) {
+                    alert('Please provide a dataset name');
+                    return;
+                }
+                
+                // Filter out invalid pairs (must have both instruction and output)
+                const validPairs = generatedPairs.filter(
+                    pair => pair.instruction && pair.instruction.trim() && 
+                            pair.output && pair.output.trim()
+                );
+                
+                if (validPairs.length === 0) {
+                    alert('No valid pairs to save. Each pair must have both instruction and output.');
+                    return;
+                }
+                
+                if (validPairs.length !== generatedPairs.length) {
+                    if (!confirm(`Only ${validPairs.length} out of ${generatedPairs.length} pairs are valid. Save only the valid pairs?`)) {
+                        return;
+                    }
+                }
+                
+                setSaving(true);
+                try {
+                    // Convert pairs to JSONL format
+                    const jsonlContent = validPairs
+                        .map(pair => JSON.stringify({
+                            instruction: pair.instruction.trim(),
+                            input: pair.input || '',
+                            output: pair.output.trim()
+                        }))
+                        .join('\n');
+                    
+                    console.log('Saving dataset:', {
+                        name: datasetName,
+                        pairs: validPairs.length,
+                        contentLength: jsonlContent.length
+                    });
+                    
+                    // Create a blob and upload
+                    const blob = new Blob([jsonlContent], { type: 'text/plain' });
+                    
+                    // Create FormData
+                    const formData = new FormData();
+                    formData.append('file', blob, `${datasetName}.jsonl`);
+                    
+                    const url = `${API_BASE_URL}/datasets/upload?name=${encodeURIComponent(datasetName.trim())}${description ? '&description=' + encodeURIComponent(description.trim()) : ''}`;
+                    
+                    console.log('Uploading to:', url);
+                    
+                    const res = await fetch(url, {
+                        method: 'POST',
+                        body: formData
+                    });
+                    
+                    const responseText = await res.text();
+                    console.log('Response status:', res.status);
+                    console.log('Response text:', responseText);
+                    
+                    if (!res.ok) {
+                        let errorDetail = 'Save failed';
+                        try {
+                            const error = JSON.parse(responseText);
+                            errorDetail = error.detail || error.message || errorDetail;
+                        } catch (e) {
+                            errorDetail = responseText || errorDetail;
+                        }
+                        throw new Error(errorDetail);
+                    }
+                    
+                    const data = JSON.parse(responseText);
+                    console.log('Upload successful:', data);
+                    
+                    // Update the datasets list
+                    await onSave(data);
+                    
+                    // Reset form
+                    setGeneratedPairs([]);
+                    setInputText('');
+                    setDatasetName('');
+                    setDescription('');
+                    
+                    alert('Dataset saved successfully! You can find it in the Datasets tab.');
+                } catch (error) {
+                    console.error('Save error:', error);
+                    const errorMessage = error.message || 'Failed to save dataset. Please check the console for details.';
+                    alert('Failed to save dataset: ' + errorMessage);
+                } finally {
+                    setSaving(false);
+                }
+            };
+            
+            const removePair = (index) => {
+                setGeneratedPairs(prev => prev.filter((_, i) => i !== index));
+            };
+            
+            const updatePair = (index, field, value) => {
+                setGeneratedPairs(prev => prev.map((pair, i) => 
+                    i === index ? { ...pair, [field]: value } : pair
+                ));
+            };
+            
+            return (
+                <div className="space-y-6">
+                    {/* Input Section */}
+                    <div className="bg-white p-6 rounded-xl card-shadow">
+                        <h3 className="text-xl font-semibold mb-4">Generate Dataset from Text</h3>
+                        <p className="text-gray-600 text-sm mb-4">
+                            Paste your raw text, and AI will automatically generate instruction-output pairs for fine-tuning.
+                        </p>
+                        
+                        <div className="space-y-4">
+                            <div>
+                                <label className="block text-sm font-medium text-gray-700 mb-1">
+                                    Raw Text Input
+                                </label>
+                                <textarea
+                                    value={inputText}
+                                    onChange={(e) => setInputText(e.target.value)}
+                                    className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purple-500 focus:border-transparent"
+                                    rows="8"
+                                    placeholder="Paste your text, documentation, facts, or any information here..."
+                                />
+                                <p className="text-xs text-gray-500 mt-1">
+                                    Characters: {inputText.length} (minimum 20 required)
+                                </p>
+                            </div>
+                            
+                            <div className="grid grid-cols-2 gap-4">
+                                <div>
+                                    <label className="block text-sm font-medium text-gray-700 mb-1">
+                                        Max Pairs to Generate
+                                    </label>
+                                    <input
+                                        type="number"
+                                        value={maxPairs}
+                                        onChange={(e) => setMaxPairs(parseInt(e.target.value))}
+                                        min="5"
+                                        max="100"
+                                        step="5"
+                                        className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purple-500 focus:border-transparent"
+                                    />
+                                </div>
+                                
+                                <div>
+                                    <label className="block text-sm font-medium text-gray-700 mb-1">
+                                        Model
+                                    </label>
+                                    <select
+                                        value={modelName}
+                                        onChange={(e) => setModelName(e.target.value)}
+                                        className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purple-500 focus:border-transparent"
+                                    >
+                                        <option value="llama3.2">llama3.2 (auto-match)</option>
+                                        <option value="llama3.2:1b">llama3.2:1b</option>
+                                        <option value="llama2">llama2</option>
+                                        <option value="mistral">mistral</option>
+                                        <option value="phi3">phi3</option>
+                                        <option value="foodigo_vhybrid:latest">foodigo_vhybrid:latest</option>
+                                        <option value="generic_bot_v0:latest">generic_bot_v0:latest</option>
+                                        <option value="demo_support_bot_v2:latest">demo_support_bot_v2:latest</option>
+                                        <option value="general_support_bot_v0:latest">general_support_bot_v0:latest</option>
+                                    </select>
+                                </div>
+                            </div>
+                            
+                            <button
+                                onClick={handleGenerate}
+                                disabled={generating || inputText.trim().length < 20}
+                                className="w-full px-6 py-3 gradient-bg text-white rounded-lg hover:opacity-90 disabled:opacity-50 disabled:cursor-not-allowed font-medium"
+                            >
+                                {generating ? 'Generating...' : '✨ Generate Dataset with AI'}
+                            </button>
+                        </div>
+                    </div>
+                    
+                    {/* Generated Pairs Section */}
+                    {generatedPairs.length > 0 && (
+                        <div className="bg-white p-6 rounded-xl card-shadow">
+                            <h3 className="text-xl font-semibold mb-4">
+                                Generated Pairs ({generatedPairs.length})
+                            </h3>
+                            <p className="text-gray-600 text-sm mb-4">
+                                Review and edit the generated pairs before saving.
+                            </p>
+                            
+                            <div className="space-y-4 max-h-96 overflow-y-auto custom-scrollbar mb-4">
+                                {generatedPairs.map((pair, index) => (
+                                    <div key={index} className="border border-gray-200 rounded-lg p-4 hover:bg-gray-50">
+                                        <div className="flex items-start justify-between mb-2">
+                                            <span className="text-xs font-medium text-gray-500">Pair {index + 1}</span>
+                                            <button
+                                                onClick={() => removePair(index)}
+                                                className="text-red-500 hover:text-red-700"
+                                            >
+                                                <IconTrash2 size={16} />
+                                            </button>
+                                        </div>
+                                        
+                                        <div className="space-y-2">
+                                            <div>
+                                                <label className="block text-xs font-medium text-gray-600 mb-1">
+                                                    Instruction (Question)
+                                                </label>
+                                                {editingPair === index ? (
+                                                    <input
+                                                        type="text"
+                                                        value={pair.instruction}
+                                                        onChange={(e) => updatePair(index, 'instruction', e.target.value)}
+                                                        onBlur={() => setEditingPair(null)}
+                                                        autoFocus
+                                                        className="w-full px-2 py-1 text-sm border border-gray-300 rounded focus:ring-2 focus:ring-purple-500 focus:border-transparent"
+                                                    />
+                                                ) : (
+                                                    <p
+                                                        onClick={() => setEditingPair(index)}
+                                                        className="text-sm text-gray-800 cursor-pointer hover:bg-gray-100 p-2 rounded"
+                                                    >
+                                                        {pair.instruction}
+                                                    </p>
+                                                )}
+                                            </div>
+                                            
+                                            <div>
+                                                <label className="block text-xs font-medium text-gray-600 mb-1">
+                                                    Output (Answer)
+                                                </label>
+                                                <textarea
+                                                    value={pair.output}
+                                                    onChange={(e) => updatePair(index, 'output', e.target.value)}
+                                                    className="w-full px-2 py-1 text-sm border border-gray-300 rounded focus:ring-2 focus:ring-purple-500 focus:border-transparent"
+                                                    rows="2"
+                                                />
+                                            </div>
+                                        </div>
+                                    </div>
+                                ))}
+                            </div>
+                            
+                            {/* Save Section */}
+                            <div className="border-t pt-4 space-y-4">
+                                <div className="grid grid-cols-2 gap-4">
+                                    <div>
+                                        <label className="block text-sm font-medium text-gray-700 mb-1">
+                                            Dataset Name *
+                                        </label>
+                                        <input
+                                            type="text"
+                                            value={datasetName}
+                                            onChange={(e) => setDatasetName(e.target.value)}
+                                            className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purple-500 focus:border-transparent"
+                                            placeholder="e.g., generated_dataset_v1"
+                                        />
+                                    </div>
+                                    
+                                    <div>
+                                        <label className="block text-sm font-medium text-gray-700 mb-1">
+                                            Description
+                                        </label>
+                                        <input
+                                            type="text"
+                                            value={description}
+                                            onChange={(e) => setDescription(e.target.value)}
+                                            className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purple-500 focus:border-transparent"
+                                            placeholder="Optional description..."
+                                        />
+                                    </div>
+                                </div>
+                                
+                                <div className="space-y-2">
+                                    {!datasetName && (
+                                        <p className="text-sm text-amber-600">
+                                            ⚠️ Please enter a dataset name to enable saving
+                                        </p>
+                                    )}
+                                    <div className="flex space-x-4">
+                                        <button
+                                            onClick={handleSaveDataset}
+                                            disabled={saving || !datasetName || !datasetName.trim()}
+                                            className="flex-1 px-6 py-3 gradient-bg text-white rounded-lg hover:opacity-90 disabled:opacity-50 disabled:cursor-not-allowed font-medium transition-opacity"
+                                        >
+                                            {saving ? 'Saving...' : '💾 Save Dataset'}
+                                        </button>
+                                        
+                                        <button
+                                            onClick={() => {
+                                                if (confirm('Clear all generated pairs?')) {
+                                                    setGeneratedPairs([]);
+                                                    setInputText('');
+                                                }
+                                            }}
+                                            className="px-6 py-3 bg-gray-200 text-gray-700 rounded-lg hover:bg-gray-300"
+                                        >
+                                            Clear All
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    )}
                 </div>
             );
         };
@@ -1116,6 +1469,7 @@
             const tabs = [
                 { id: 'dashboard', label: 'Dashboard', icon: IconLayoutDashboard },
                 { id: 'datasets', label: 'Datasets', icon: IconDatabase },
+                { id: 'generate', label: 'Generate Dataset', icon: IconSparkles },
                 { id: 'experiments', label: 'Experiments', icon: IconFlaskConical },
                 { id: 'testing', label: 'Model Testing', icon: IconTestTube2 },
                 { id: 'evaluation', label: 'Evaluation', icon: IconChartBar }
@@ -1189,6 +1543,9 @@
                                 onUpload={uploadDataset}
                                 onDelete={deleteDataset}
                             />
+                        )}
+                        {activeTab === 'generate' && (
+                            <DatasetGeneration onSave={uploadDataset} />
                         )}
                         {activeTab === 'experiments' && (
                             <Experiments 
